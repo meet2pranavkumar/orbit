@@ -1,0 +1,1865 @@
+{
+  "cs": {
+    "x": "Harvard CS50",
+    "t": "Introduction to Computer Science",
+    "u": "https://cs50.harvard.edu/x/",
+    "tag": "Free certificate"
+  },
+  "python": {
+    "x": "Harvard CS50",
+    "t": "Introduction to Programming with Python",
+    "u": "https://cs50.harvard.edu/python/",
+    "tag": "Free certificate"
+  },
+  "sql": {
+    "x": "Harvard CS50",
+    "t": "Introduction to Databases with SQL",
+    "u": "https://cs50.harvard.edu/sql/",
+    "tag": "Free certificate"
+  },
+  "ai": {
+    "x": "Harvard CS50",
+    "t": "Introduction to Artificial Intelligence with Python",
+    "u": "https://cs50.harvard.edu/ai/",
+    "tag": "Free certificate",
+    "ai": true
+  },
+  "web": {
+    "x": "Harvard CS50",
+    "t": "Web Programming with Python and JavaScript",
+    "u": "https://cs50.harvard.edu/web/",
+    "tag": "Free certificate"
+  },
+  "r": {
+    "x": "Harvard CS50",
+    "t": "Introduction to Programming with R",
+    "u": "https://cs50.harvard.edu/r/",
+    "tag": "Free certificate"
+  },
+  "security": {
+    "x": "Harvard CS50",
+    "t": "Introduction to Cybersecurity",
+    "u": "https://cs50.harvard.edu/cybersecurity/",
+    "tag": "Free certificate"
+  },
+  "scratch": {
+    "x": "Harvard CS50",
+    "t": "Introduction to Programming with Scratch",
+    "u": "https://cs50.harvard.edu/scratch/",
+    "tag": "Free certificate"
+  },
+  "ml": {
+    "x": "Google",
+    "t": "Machine Learning Crash Course",
+    "u": "https://developers.google.com/machine-learning/crash-course",
+    "tag": "Free course"
+  },
+  "intro": {
+    "x": "Google",
+    "t": "Introduction to Machine Learning",
+    "u": "https://developers.google.com/machine-learning/intro-to-ml",
+    "tag": "Free course"
+  },
+  "clusters": {
+    "x": "Google",
+    "t": "Clustering",
+    "u": "https://developers.google.com/machine-learning/clustering",
+    "tag": "Free course"
+  },
+  "rec": {
+    "x": "Google",
+    "t": "Recommendation Systems",
+    "u": "https://developers.google.com/machine-learning/recommendation",
+    "tag": "Free course"
+  },
+  "techwrite": {
+    "x": "Google",
+    "t": "Technical Writing One",
+    "u": "https://developers.google.com/tech-writing/one",
+    "tag": "Free resource"
+  },
+  "write2": {
+    "x": "Google",
+    "t": "Technical Writing Two",
+    "u": "https://developers.google.com/tech-writing/two",
+    "tag": "Free resource"
+  },
+  "mlprod": {
+    "x": "Google",
+    "t": "Managing ML Projects",
+    "u": "https://developers.google.com/machine-learning/managing-ml-projects",
+    "tag": "Free course"
+  },
+  "js": {
+    "x": "The Odin Project",
+    "t": "JavaScript",
+    "u": "https://www.theodinproject.com/paths/full-stack-javascript/courses/javascript",
+    "tag": "Free course"
+  },
+  "react": {
+    "x": "The Odin Project",
+    "t": "React",
+    "u": "https://www.theodinproject.com/paths/full-stack-javascript/courses/react",
+    "tag": "Free course"
+  },
+  "node": {
+    "x": "The Odin Project",
+    "t": "NodeJS",
+    "u": "https://www.theodinproject.com/paths/full-stack-javascript/courses/nodejs",
+    "tag": "Free course"
+  },
+  "foundations": {
+    "x": "The Odin Project",
+    "t": "Foundations",
+    "u": "https://www.theodinproject.com/paths/foundations/courses/foundations",
+    "tag": "Free course"
+  },
+  "css": {
+    "x": "The Odin Project",
+    "t": "Intermediate HTML and CSS",
+    "u": "https://www.theodinproject.com/paths/full-stack-javascript/courses/intermediate-html-and-css",
+    "tag": "Free course"
+  },
+  "ruby": {
+    "x": "The Odin Project",
+    "t": "Ruby",
+    "u": "https://www.theodinproject.com/paths/full-stack-ruby-on-rails/courses/ruby",
+    "tag": "Free course"
+  },
+  "rails": {
+    "x": "The Odin Project",
+    "t": "Ruby on Rails",
+    "u": "https://www.theodinproject.com/paths/full-stack-ruby-on-rails/courses/ruby-on-rails",
+    "tag": "Free course"
+  },
+  "db": {
+    "x": "The Odin Project",
+    "t": "Databases",
+    "u": "https://www.theodinproject.com/paths/full-stack-javascript/courses/databases",
+    "tag": "Free course"
+  },
+  "pandas": {
+    "x": "Kaggle",
+    "t": "Pandas",
+    "u": "https://www.kaggle.com/learn/pandas",
+    "tag": "Free certificate",
+    "certificate": "Complete the lessons and exercises using a free Kaggle account. Find the certificate in Kaggle Learn after completion.",
+    "info": "https://www.kaggle.com/learn-course-certificates",
+    "ai": false
+  },
+  "viz": {
+    "x": "Kaggle",
+    "t": "Data Visualization",
+    "u": "https://www.kaggle.com/learn/data-visualization",
+    "tag": "Free certificate",
+    "certificate": "Complete the lessons and exercises using a free Kaggle account. Find the certificate in Kaggle Learn after completion.",
+    "info": "https://www.kaggle.com/learn-course-certificates",
+    "ai": false
+  },
+  "keras": {
+    "x": "fast.ai",
+    "t": "Practical Deep Learning for Coders",
+    "u": "https://course.fast.ai/",
+    "tag": "Free course"
+  },
+  "cv": {
+    "x": "Stanford",
+    "t": "Deep Learning for Computer Vision",
+    "u": "https://cs231n.stanford.edu/",
+    "tag": "Free course"
+  },
+  "time": {
+    "x": "Kaggle",
+    "t": "Time Series",
+    "u": "https://www.kaggle.com/learn/time-series",
+    "tag": "Free certificate",
+    "certificate": "Complete the lessons and exercises using a free Kaggle account. Find the certificate in Kaggle Learn after completion.",
+    "info": "https://www.kaggle.com/learn-course-certificates",
+    "ai": false
+  },
+  "geo": {
+    "x": "Kaggle",
+    "t": "Geospatial Analysis",
+    "u": "https://www.kaggle.com/learn/geospatial-analysis",
+    "tag": "Free certificate",
+    "certificate": "Complete the lessons and exercises using a free Kaggle account. Find the certificate in Kaggle Learn after completion.",
+    "info": "https://www.kaggle.com/learn-course-certificates",
+    "ai": false
+  },
+  "introprogram": {
+    "x": "Kaggle",
+    "t": "Intro to Programming",
+    "u": "https://www.kaggle.com/learn/intro-to-programming",
+    "tag": "Free certificate",
+    "certificate": "Complete the lessons and exercises using a free Kaggle account. Find the certificate in Kaggle Learn after completion.",
+    "info": "https://www.kaggle.com/learn-course-certificates",
+    "ai": false
+  },
+  "clean": {
+    "x": "Kaggle",
+    "t": "Data Cleaning",
+    "u": "https://www.kaggle.com/learn/data-cleaning",
+    "tag": "Free certificate",
+    "certificate": "Complete the lessons and exercises using a free Kaggle account. Find the certificate in Kaggle Learn after completion.",
+    "info": "https://www.kaggle.com/learn-course-certificates",
+    "ai": false
+  },
+  "kpython": {
+    "x": "Kaggle",
+    "t": "Python",
+    "u": "https://www.kaggle.com/learn/python",
+    "tag": "Free certificate",
+    "certificate": "Complete the lessons and exercises using a free Kaggle account. Find the certificate in Kaggle Learn after completion.",
+    "info": "https://www.kaggle.com/learn-course-certificates",
+    "ai": false
+  },
+  "kml": {
+    "x": "Kaggle",
+    "t": "Intro to Machine Learning",
+    "u": "https://www.kaggle.com/learn/intro-to-machine-learning",
+    "tag": "Free certificate",
+    "certificate": "Complete the lessons and exercises using a free Kaggle account. Find the certificate in Kaggle Learn after completion.",
+    "info": "https://www.kaggle.com/learn-course-certificates",
+    "ai": true
+  },
+  "intml": {
+    "x": "Kaggle",
+    "t": "Intermediate Machine Learning",
+    "u": "https://www.kaggle.com/learn/intermediate-machine-learning",
+    "tag": "Free certificate",
+    "certificate": "Complete the lessons and exercises using a free Kaggle account. Find the certificate in Kaggle Learn after completion.",
+    "info": "https://www.kaggle.com/learn-course-certificates",
+    "ai": true
+  },
+  "ksql": {
+    "x": "Kaggle",
+    "t": "Intro to SQL",
+    "u": "https://www.kaggle.com/learn/intro-to-sql",
+    "tag": "Free certificate",
+    "certificate": "Complete the lessons and exercises using a free Kaggle account. Find the certificate in Kaggle Learn after completion.",
+    "info": "https://www.kaggle.com/learn-course-certificates",
+    "ai": false
+  },
+  "kadvsql": {
+    "x": "Kaggle",
+    "t": "Advanced SQL",
+    "u": "https://www.kaggle.com/learn/advanced-sql",
+    "tag": "Free certificate",
+    "certificate": "Complete the lessons and exercises using a free Kaggle account. Find the certificate in Kaggle Learn after completion.",
+    "info": "https://www.kaggle.com/learn-course-certificates",
+    "ai": false
+  },
+  "explain": {
+    "x": "Kaggle",
+    "t": "Machine Learning Explainability",
+    "u": "https://www.kaggle.com/learn/machine-learning-explainability",
+    "tag": "Free certificate",
+    "certificate": "Complete the lessons and exercises using a free Kaggle account. Find the certificate in Kaggle Learn after completion.",
+    "info": "https://www.kaggle.com/learn-course-certificates",
+    "ai": true
+  },
+  "ethics": {
+    "x": "Kaggle",
+    "t": "Intro to AI Ethics",
+    "u": "https://www.kaggle.com/learn/intro-to-ai-ethics",
+    "tag": "Free certificate",
+    "certificate": "Complete the lessons and exercises using a free Kaggle account. Find the certificate in Kaggle Learn after completion.",
+    "info": "https://www.kaggle.com/learn-course-certificates",
+    "ai": true
+  },
+  "nlp": {
+    "x": "Hugging Face",
+    "t": "LLM Course",
+    "u": "https://huggingface.co/learn/llm-course/chapter1/1",
+    "tag": "Free course"
+  },
+  "agents": {
+    "x": "Hugging Face",
+    "t": "Agents Course",
+    "u": "https://huggingface.co/learn/agents-course/unit0/introduction",
+    "tag": "Free certificate",
+    "certificate": "Finish Unit 1, one use case assignment and the final challenge.",
+    "ai": true
+  },
+  "rl": {
+    "x": "Hugging Face",
+    "t": "Deep Reinforcement Learning",
+    "u": "https://huggingface.co/learn/deep-rl-course/unit0/introduction",
+    "tag": "Free certificate",
+    "certificate": "Complete 80% of the assignments for the completion certificate.",
+    "ai": true
+  },
+  "audio": {
+    "x": "Hugging Face",
+    "t": "Audio Course",
+    "u": "https://huggingface.co/learn/audio-course/chapter0/introduction",
+    "tag": "Free certificate",
+    "certificate": "Pass at least three of the four hands-on assignments.",
+    "ai": true,
+    "info": "https://huggingface.co/learn/audio-course/chapter8/certification"
+  },
+  "algo": {
+    "x": "MIT OpenCourseWare",
+    "t": "Introduction to Algorithms",
+    "u": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+    "tag": "Free course"
+  },
+  "dist": {
+    "x": "MIT OpenCourseWare",
+    "t": "Computer System Engineering",
+    "u": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/",
+    "tag": "Free course"
+  },
+  "statistics": {
+    "x": "MIT OpenCourseWare",
+    "t": "Introduction to Probability and Statistics",
+    "u": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+    "tag": "Free course"
+  },
+  "math": {
+    "x": "MIT OpenCourseWare",
+    "t": "Linear Algebra",
+    "u": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+    "tag": "Free course"
+  },
+  "circuits": {
+    "x": "MIT OpenCourseWare",
+    "t": "Circuits and Electronics",
+    "u": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
+    "tag": "Free course"
+  },
+  "physics": {
+    "x": "MIT OpenCourseWare",
+    "t": "Classical Mechanics",
+    "u": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+    "tag": "Free course"
+  },
+  "os": {
+    "x": "MIT OpenCourseWare",
+    "t": "Operating System Engineering",
+    "u": "https://ocw.mit.edu/courses/6-828-operating-system-engineering-fall-2012/",
+    "tag": "Free course"
+  },
+  "java": {
+    "x": "University of Helsinki",
+    "t": "Java Programming",
+    "u": "https://java-programming.mooc.fi/",
+    "tag": "Free course"
+  },
+  "full": {
+    "x": "University of Helsinki",
+    "t": "Full Stack Open",
+    "u": "https://fullstackopen.com/en/",
+    "tag": "Free course"
+  },
+  "docker": {
+    "x": "University of Helsinki",
+    "t": "DevOps with Docker",
+    "u": "https://devopswithdocker.com/",
+    "tag": "Free course"
+  },
+  "kube": {
+    "x": "University of Helsinki",
+    "t": "DevOps with Kubernetes",
+    "u": "https://courses.mooc.fi/org/uh-cs/courses/devops-with-kubernetes",
+    "tag": "Free course"
+  },
+  "git": {
+    "x": "GitHub Skills",
+    "t": "Introduction to GitHub",
+    "u": "https://github.com/skills/introduction-to-github",
+    "tag": "Free resource"
+  },
+  "cicd": {
+    "x": "GitHub Skills",
+    "t": "Test with Actions",
+    "u": "https://github.com/skills/test-with-actions",
+    "tag": "Free resource"
+  },
+  "pages": {
+    "x": "GitHub Skills",
+    "t": "GitHub Pages",
+    "u": "https://github.com/skills/github-pages",
+    "tag": "Free resource"
+  },
+  "aws": {
+    "x": "Amazon Web Services",
+    "t": "AWS Educate",
+    "u": "https://aws.amazon.com/education/awseducate/",
+    "tag": "Free resource"
+  },
+  "gcp": {
+    "x": "Google",
+    "t": "Google Cloud overview",
+    "u": "https://docs.cloud.google.com/docs/overview",
+    "tag": "Free resource"
+  },
+  "android": {
+    "x": "Google",
+    "t": "Android Basics with Compose",
+    "u": "https://developer.android.com/courses/android-basics-compose/course",
+    "tag": "Free course"
+  },
+  "go": {
+    "x": "Go",
+    "t": "A Tour of Go",
+    "u": "https://go.dev/tour/welcome/1",
+    "tag": "Free resource"
+  },
+  "rust": {
+    "x": "Google",
+    "t": "Comprehensive Rust",
+    "u": "https://google.github.io/comprehensive-rust/",
+    "tag": "Free course"
+  },
+  "cpp": {
+    "x": "LearnCpp",
+    "t": "Learn C++",
+    "u": "https://www.learncpp.com/",
+    "tag": "Free resource"
+  },
+  "swift": {
+    "x": "Apple",
+    "t": "Develop in Swift Tutorials",
+    "u": "https://developer.apple.com/tutorials/develop-in-swift/",
+    "tag": "Free resource"
+  },
+  "ts": {
+    "x": "TypeScript",
+    "t": "The TypeScript Handbook",
+    "u": "https://www.typescriptlang.org/docs/handbook/intro.html",
+    "tag": "Free resource"
+  },
+  "linux": {
+    "x": "MIT",
+    "t": "The Missing Semester of Your CS Education",
+    "u": "https://missing.csail.mit.edu/",
+    "tag": "Free course"
+  },
+  "torch": {
+    "x": "PyTorch",
+    "t": "Learn the Basics",
+    "u": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+    "tag": "Free resource"
+  },
+  "tf": {
+    "x": "TensorFlow",
+    "t": "TensorFlow basics",
+    "u": "https://www.tensorflow.org/tutorials/quickstart/beginner",
+    "tag": "Free resource"
+  },
+  "spark": {
+    "x": "Apache Spark",
+    "t": "Quick Start",
+    "u": "https://spark.apache.org/docs/latest/quick-start.html",
+    "tag": "Free resource"
+  },
+  "figma": {
+    "x": "Figma",
+    "t": "What is Figma?",
+    "u": "https://help.figma.com/hc/en-us/articles/14563969806359-What-is-Figma",
+    "tag": "Free resource"
+  },
+  "excel": {
+    "x": "Microsoft",
+    "t": "Excel help and learning",
+    "u": "https://support.microsoft.com/en-us/office/excel-video-training-9bc05390-e94c-46af-a5b3-d7c22f6990bb",
+    "tag": "Free resource"
+  },
+  "csharp": {
+    "x": "Microsoft",
+    "t": "Write your first code using C#",
+    "u": "https://learn.microsoft.com/en-us/training/paths/get-started-c-sharp-part-1/",
+    "tag": "Free course"
+  },
+  "net": {
+    "x": "Cisco",
+    "t": "Networking Basics",
+    "u": "https://www.netacad.com/courses/networking-basics",
+    "tag": "Free course"
+  },
+  "tableau": {
+    "x": "Tableau",
+    "t": "Tableau training videos",
+    "u": "https://www.tableau.com/learn/training",
+    "tag": "Free resource"
+  },
+  "html": {
+    "x": "Google",
+    "t": "Learn HTML",
+    "u": "https://web.dev/learn/html/",
+    "tag": "Free course"
+  },
+  "jsweb": {
+    "x": "Google",
+    "t": "Learn JavaScript",
+    "u": "https://web.dev/learn/javascript/",
+    "tag": "Free course"
+  },
+  "access": {
+    "x": "Google",
+    "t": "Learn Accessibility",
+    "u": "https://web.dev/learn/accessibility/",
+    "tag": "Free course"
+  },
+  "performance": {
+    "x": "Google",
+    "t": "Learn Performance",
+    "u": "https://web.dev/learn/performance/",
+    "tag": "Free course"
+  },
+  "cssweb": {
+    "x": "Google",
+    "t": "Learn CSS",
+    "u": "https://web.dev/learn/css/",
+    "tag": "Free course"
+  },
+  "test": {
+    "x": "Google",
+    "t": "Learn Testing",
+    "u": "https://web.dev/learn/testing/",
+    "tag": "Free course"
+  },
+  "design": {
+    "x": "Google",
+    "t": "Learn Responsive Design",
+    "u": "https://web.dev/learn/design/",
+    "tag": "Free course"
+  },
+  "hardware": {
+    "x": "Nand2Tetris",
+    "t": "Build a Modern Computer from First Principles",
+    "u": "https://www.nand2tetris.org/course",
+    "tag": "Free course"
+  },
+  "mech": {
+    "x": "MIT OpenCourseWare",
+    "t": "Elements of Mechanical Design",
+    "u": "https://ocw.mit.edu/courses/2-72-elements-of-mechanical-design-spring-2009/",
+    "tag": "Free course"
+  },
+  "game": {
+    "x": "Godot",
+    "t": "Your first 2D game",
+    "u": "https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html",
+    "tag": "Free resource"
+  },
+  "data": {
+    "x": "Microsoft",
+    "t": "Data Science for Beginners",
+    "u": "https://microsoft.github.io/Data-Science-For-Beginners/",
+    "tag": "Free course"
+  },
+  "mlbasic": {
+    "x": "Microsoft",
+    "t": "Machine Learning for Beginners",
+    "u": "https://microsoft.github.io/ML-For-Beginners/",
+    "tag": "Free course"
+  },
+  "iot": {
+    "x": "Microsoft",
+    "t": "IoT for Beginners",
+    "u": "https://microsoft.github.io/IoT-For-Beginners/",
+    "tag": "Free course"
+  },
+  "aiintro": {
+    "x": "Microsoft",
+    "t": "AI for Beginners",
+    "u": "https://microsoft.github.io/AI-For-Beginners/",
+    "tag": "Free course"
+  },
+  "aiagents": {
+    "x": "Microsoft",
+    "t": "AI Agents for Beginners",
+    "u": "https://github.com/microsoft/ai-agents-for-beginners",
+    "tag": "Free course"
+  },
+  "genai": {
+    "x": "Microsoft",
+    "t": "Generative AI for Beginners",
+    "u": "https://github.com/microsoft/generative-ai-for-beginners",
+    "tag": "Free course"
+  },
+  "webintro": {
+    "x": "Microsoft",
+    "t": "Web Development for Beginners",
+    "u": "https://microsoft.github.io/Web-Dev-For-Beginners/",
+    "tag": "Free course"
+  },
+  "postgres": {
+    "x": "PostgreSQL",
+    "t": "PostgreSQL Tutorial",
+    "u": "https://www.postgresql.org/docs/current/tutorial.html",
+    "tag": "Free resource"
+  },
+  "matlab": {
+    "x": "MathWorks",
+    "t": "MATLAB Onramp",
+    "u": "https://matlabacademy.mathworks.com/details/matlab-onramp/gettingstarted",
+    "tag": "Free certificate",
+    "l": "Interactive · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Use a free MathWorks account to finish the interactive Onramp exercises in your browser. Open your course progress page to download the completion certificate.",
+    "info": "https://blogs.mathworks.com/matlab/2025/09/11/learning-matlab-in-2025/",
+    "topics": "MATLAB"
+  },
+  "powerbi": {
+    "x": "Microsoft",
+    "t": "Get started with Microsoft data analytics",
+    "u": "https://learn.microsoft.com/en-us/training/paths/get-started-power-bi/",
+    "tag": "Free course"
+  },
+  "apis": {
+    "x": "MDN",
+    "t": "Introduction to web APIs",
+    "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Introduction",
+    "tag": "Free resource"
+  },
+  "mechanical": {
+    "x": "Onshape",
+    "t": "CAD Basics",
+    "u": "https://learn.onshape.com/learn/learning-path/introduction-to-cad",
+    "tag": "Free course"
+  },
+  "perl": {
+    "x": "Perl",
+    "t": "Learn Perl",
+    "u": "https://perldoc.perl.org/perlintro",
+    "tag": "Free resource"
+  },
+  "scala": {
+    "x": "Scala",
+    "t": "Scala Book",
+    "u": "https://docs.scala-lang.org/scala3/book/introduction.html",
+    "tag": "Free resource"
+  },
+  "blockchain": {
+    "x": "MIT OpenCourseWare",
+    "t": "Blockchain and Money",
+    "u": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/",
+    "tag": "Free course"
+  },
+  "mscloud": {
+    "x": "Microsoft",
+    "t": "Describe cloud computing",
+    "u": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/",
+    "tag": "Free module"
+  },
+  "art": {
+    "x": "Krita",
+    "t": "Digital painting tutorials",
+    "u": "https://docs.krita.org/en/tutorials.html",
+    "tag": "Free resource"
+  },
+  "anim": {
+    "x": "Blender",
+    "t": "Animation and rigging",
+    "u": "https://docs.blender.org/manual/en/latest/animation/index.html",
+    "tag": "Free resource"
+  },
+  "elementAi": {
+    "x": "Elements of AI",
+    "t": "Introduction to AI",
+    "u": "https://course.elementsofai.com/",
+    "tag": "Free certificate",
+    "certificate": "Complete the course exercises and required peer reviews. Your free digital certificate appears on your profile after review.",
+    "ai": true,
+    "info": "https://www.elementsofai.com/faq/i-have-passed-an-elements-of-ai-course-where-is-my-certificate-2"
+  },
+  "hubGTM": {
+    "x": "HubSpot Academy",
+    "t": "AI for GTM Bootcamp",
+    "u": "https://academy.hubspot.com/courses/ai-for-gtm-bootcamp",
+    "tag": "Free certificate",
+    "certificate": "Create a free Academy account and finish the six-week certification course on using AI for sales and marketing.",
+    "ai": true
+  },
+  "tcs-ai-foundation": {
+    "x": "TCS iON",
+    "t": "Career Edge – AI Foundation",
+    "u": "https://www.tcsion.com/courses/career-edge-ai-foundation/",
+    "tag": "Free certificate",
+    "certificate": "Finish the self-paced modules and the online assessments, including the final assessment. TCS iON provides a verifiable digital certificate.",
+    "ai": true,
+    "info": "https://www.tcsion.com/courses/main-page-career-edge/"
+  },
+  "tcs-young-professional": {
+    "x": "TCS iON",
+    "t": "Career Edge – Young Professional",
+    "u": "https://www.tcsion.com/courses/career-edge-young-professional/",
+    "tag": "Free certificate",
+    "certificate": "Finish the self-paced modules and the online assessments, including the final assessment. TCS iON provides a verifiable digital certificate.",
+    "ai": false,
+    "info": "https://www.tcsion.com/courses/main-page-career-edge/"
+  },
+  "nvidia-genai": {
+    "x": "NVIDIA",
+    "t": "AI for All · From Basics to GenAI Practice",
+    "u": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15139849",
+    "tag": "Free certificate",
+    "l": "3 hr 19 min · Completion quiz",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to NVIDIA Academy, finish every module and pass the completion quiz. NVIDIA issues the digital course certificate automatically.",
+    "topics": "generative AI GPUs AI agents"
+  },
+  "nvidia-dsx": {
+    "x": "NVIDIA",
+    "t": "Getting Started with NVIDIA DSX Air",
+    "u": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A16115386",
+    "tag": "Free certificate",
+    "l": "1 hr 27 min · Completion quiz",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to NVIDIA Academy, finish every module and pass the completion quiz. NVIDIA issues the digital course certificate automatically.",
+    "topics": "network simulation infrastructure"
+  },
+  "nvidia-networks": {
+    "x": "NVIDIA",
+    "t": "Introduction to Networking",
+    "u": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15139833",
+    "tag": "Free certificate",
+    "l": "1 hr 59 min · Completion quiz",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to NVIDIA Academy, finish every module and pass the completion quiz. NVIDIA issues the digital course certificate automatically.",
+    "topics": "computer networks"
+  },
+  "nvidia-linux": {
+    "x": "NVIDIA",
+    "t": "Cumulus Linux Essentials",
+    "u": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15139853",
+    "tag": "Free certificate",
+    "l": "2 hr 10 min · Completion quiz",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to NVIDIA Academy, finish every module and pass the completion quiz. NVIDIA issues the digital course certificate automatically.",
+    "topics": "networks switches"
+  },
+  "nvidia-sonic": {
+    "x": "NVIDIA",
+    "t": "SONiC Essentials by NVIDIA",
+    "u": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15139858",
+    "tag": "Free certificate",
+    "l": "40 min · Completion quiz",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to NVIDIA Academy, finish every module and pass the completion quiz. NVIDIA issues the digital course certificate automatically.",
+    "topics": "networking switches"
+  },
+  "oracle-agentic": {
+    "x": "Oracle",
+    "t": "Oracle Agentic AI Foundations Associate",
+    "u": "https://mylearn.oracle.com/ou/learning-path/become-an-oracle-agentic-ai-foundations-associate/163239",
+    "tag": "Free certificate",
+    "l": "Learning path · 1 hr exam",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Use Oracle MyLearn to study the lessons and try the practice exam. Register for the free online exam 1Z0-1157-26 on the same page. Pass it to earn the Oracle certification.",
+    "exam": true,
+    "topics": "LangChain MCP Python agents OCI"
+  },
+  "oracle-ai": {
+    "x": "Oracle",
+    "t": "OCI AI Foundations Associate",
+    "u": "https://learn.oracle.com/ols/learning-path/become-an-oci-ai-foundations-associate/146553/163544",
+    "tag": "Free certificate",
+    "l": "Learning path · 1 hr exam",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Use Oracle MyLearn to study the lessons and try the practice exam. Register for the free online exam 1Z0-1122-26 on the same page. Pass it to earn the Oracle certification.",
+    "exam": true,
+    "topics": "Oracle Cloud machine learning deep learning generative AI"
+  },
+  "oracle-cloud": {
+    "x": "Oracle",
+    "t": "OCI Foundations Associate",
+    "u": "https://mylearn.oracle.com/ou/learning-path/become-an-oci-foundations-associate/163541",
+    "tag": "Free certificate",
+    "l": "Learning path · 1 hr exam",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Use Oracle MyLearn to study the lessons and try the practice exam. Register for the free online exam 1Z0-1085-26 on the same page. Pass it to earn the Oracle certification.",
+    "exam": true,
+    "topics": "Oracle Cloud infrastructure"
+  },
+  "databricks-genai": {
+    "x": "Databricks",
+    "t": "Get Started With Generative AI on Databricks",
+    "u": "https://www.databricks.com/resources/learn/training/get-started-with-generative-ai",
+    "tag": "Free certificate",
+    "l": "2 hr · 5 videos",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Watch the five free tutorials on prompting, retrieval, model training and governance. Pass the quiz to earn the Databricks completion certificate.",
+    "topics": "RAG LLM fine-tuning prompt engineering"
+  },
+  "openai-foundations": {
+    "x": "OpenAI",
+    "t": "AI Foundations and Workflows Pathway",
+    "u": "https://academy.openai.com/public/courses/ai-foundations-dnq5w",
+    "tag": "Free certificate",
+    "l": "3 courses · 210–255 min",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Start with AI Foundations. Continue with Applied AI Foundations and Agents and Workflows. Complete the full pathway with the same ChatGPT account and score at least 80% on each assessment. Individual courses earn badges. The full pathway earns a completion certificate.",
+    "info": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+    "topics": "ChatGPT prompting"
+  },
+  "openai-api": {
+    "x": "OpenAI",
+    "t": "OpenAI API Pathway",
+    "u": "https://academy.openai.com/public/courses/scope-ai-solutions-kjplw",
+    "tag": "Free certificate",
+    "l": "5 courses · 5 hr 40 min",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Start with Scope AI Solutions, then study evaluation, agentic systems, retrieval-augmented generation and performance. Complete the full pathway with the same ChatGPT account and score at least 80% on each assessment. Individual courses earn badges. The full pathway earns a completion certificate.",
+    "info": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+    "topics": "RAG agents evals evaluation applications"
+  },
+  "openai-codex": {
+    "x": "OpenAI",
+    "t": "Codex Pathway",
+    "u": "https://academy.openai.com/public/courses",
+    "tag": "Free certificate",
+    "l": "3 courses · 4 hr 30 min",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Select Codex in the course catalogue. Take Get Started with Codex, Extend Codex Workflows and the course on scaling Codex across teams. Complete the full pathway with the same ChatGPT account and score at least 80% on each assessment. Individual courses earn badges. The full pathway earns a completion certificate.",
+    "info": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+    "topics": "coding software programming automation"
+  },
+  "neo4j-genai": {
+    "x": "Neo4j",
+    "t": "Neo4j & Generative AI Certification",
+    "u": "https://graphacademy.neo4j.com/certifications/genai-certification",
+    "tag": "Free certificate",
+    "l": "Free prep · 1 hr exam",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Follow the recommended GraphAcademy courses on the exam page. Score at least 80% on the 50-question exam to earn your certificate. Preparation, the exam and retakes are free.",
+    "info": "https://graphacademy.neo4j.com/certifications",
+    "exam": true,
+    "topics": "RAG GraphRAG vectors search knowledge graphs MCP"
+  },
+  "neo4j-gds": {
+    "x": "Neo4j",
+    "t": "Neo4j Graph Data Science Certification",
+    "u": "https://graphacademy.neo4j.com/certifications/gds-certification",
+    "tag": "Free certificate",
+    "l": "Free prep · 1 hr exam",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Follow the recommended GraphAcademy courses on the exam page. Score at least 80% on the 50-question exam to earn your certificate. Preparation, the exam and retakes are free.",
+    "info": "https://graphacademy.neo4j.com/certifications",
+    "exam": true,
+    "topics": "machine learning graph algorithms analytics GDS"
+  },
+  "neo4j-professional": {
+    "x": "Neo4j",
+    "t": "Neo4j Certified Professional",
+    "u": "https://graphacademy.neo4j.com/certifications/neo4j-certification",
+    "tag": "Free certificate",
+    "l": "Free prep · 1 hr exam",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Follow the recommended GraphAcademy courses on the exam page. Score at least 80% on the 80-question exam to earn your certificate. Preparation, the exam and retakes are free.",
+    "info": "https://graphacademy.neo4j.com/certifications",
+    "exam": true,
+    "topics": "Cypher graph databases data modeling"
+  },
+  "edge-impulse-ai": {
+    "x": "Edge Impulse",
+    "t": "Edge AI Fundamentals",
+    "u": "https://docs.edgeimpulse.com/knowledge/courses/edge-ai-fundamentals",
+    "tag": "Free certificate",
+    "l": "10 sections · Final test",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Study the ten sections and take the test on the final page. Score at least 80% to receive the digital certificate by email. Retakes are free.",
+    "info": "https://docs.edgeimpulse.com/knowledge/courses/edge-ai-fundamentals/test-and-certification",
+    "topics": "tinyml embedded machine learning IoT edge MLOps"
+  },
+  "juniper-ai-networking": {
+    "x": "Juniper Networks",
+    "t": "AI in Networking for Business Leaders",
+    "u": "https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=13499",
+    "tag": "Free certificate",
+    "l": "45 min · Self-paced",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to the Juniper Learning Portal and select the free training. Finish the online course to receive the completion certificate by email.",
+    "topics": "AIOps machine learning computer networks automation"
+  },
+  "fortinet-nse1": {
+    "x": "Fortinet",
+    "t": "Cybersecurity and Cloud Fundamentals",
+    "u": "https://training.fortinet.com/local/staticpage/view.php?page=library_cybersecurity-and-cloud-fundamentals",
+    "tag": "Free certificate",
+    "l": "11 hr · NSE 1",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to the Fortinet Training Institute and pass the free self-paced course for NSE 1. Download your course completion certificate from Completed Courses. The NSE credential appears separately.",
+    "info": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000665753-what-are-the-new-certification-requirements-",
+    "topics": "network security NGFW firewall"
+  },
+  "fortinet-nse2": {
+    "x": "Fortinet",
+    "t": "Introduction to the Next Generation Firewall",
+    "u": "https://training.fortinet.com/local/staticpage/view.php?page=library_introduction-to-next-generation-firewall",
+    "tag": "Free certificate",
+    "l": "2 hr · NSE 2",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to the Fortinet Training Institute and pass the free self-paced course for NSE 2. Download your course completion certificate from Completed Courses. The NSE credential appears separately.",
+    "info": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000665753-what-are-the-new-certification-requirements-",
+    "topics": "network security NGFW firewall"
+  },
+  "qualys-vm": {
+    "x": "Qualys",
+    "t": "Vulnerability Management Foundation",
+    "u": "https://www.qualys.com/training/course/vulnerability-management-foundation",
+    "tag": "Free certificate",
+    "l": "Self-paced · Cybersecurity",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Create a free Qualys training account and finish the self-paced foundation course. Qualys issues a course completion certificate.",
+    "info": "https://www.qualys.com/training/",
+    "topics": "risk management security"
+  },
+  "qualys-edr": {
+    "x": "Qualys",
+    "t": "EDR Foundation",
+    "u": "https://www.qualys.com/training/course/edr-foundation",
+    "tag": "Free certificate",
+    "l": "Self-paced · Cybersecurity",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Create a free Qualys training account and finish the self-paced foundation course. Qualys issues a course completion certificate.",
+    "info": "https://www.qualys.com/training/",
+    "topics": "endpoint detection response security"
+  },
+  "qualys-pci": {
+    "x": "Qualys",
+    "t": "PCI Compliance Foundation",
+    "u": "https://www.qualys.com/training/course/pci-compliance-foundation",
+    "tag": "Free certificate",
+    "l": "Self-paced · Cybersecurity",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Create a free Qualys training account and finish the self-paced foundation course. Qualys issues a course completion certificate.",
+    "info": "https://www.qualys.com/training/",
+    "topics": "payment card security"
+  },
+  "google-ga4": {
+    "x": "Google",
+    "t": "Google Analytics Certification",
+    "u": "https://skillshop.docebosaas.com/learn/courses/18609/google-analytics-certification-2026",
+    "tag": "Free certificate",
+    "l": "Skillshop · 4 study sections",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Google Skillshop and choose the standard certification. Use the recommended training and pass the required assessment. Download the certificate under My Activities in the Courses tab.",
+    "info": "https://support.google.com/skillshop/answer/14744470?hl=en",
+    "exam": true,
+    "topics": "digital marketing data analytics GA4"
+  },
+  "google-measure": {
+    "x": "Google",
+    "t": "Google Ads Measurement Certification",
+    "u": "https://skillshop.docebosaas.com/learn/courses/18539/google-ads-measurement-certification",
+    "tag": "Free certificate",
+    "l": "Skillshop · 2 hr 40 min",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Google Skillshop and choose the standard certification. Use the recommended training and pass the required assessment. Download the certificate under My Activities in the Courses tab.",
+    "info": "https://support.google.com/skillshop/answer/14744470?hl=en",
+    "exam": true,
+    "topics": "digital marketing data analytics advertising"
+  },
+  "google-video": {
+    "x": "Google",
+    "t": "Google Ads Video Certification",
+    "u": "https://skillshop.docebosaas.com/learn/courses/18615/google-ads-video-certification-2026",
+    "tag": "Free certificate",
+    "l": "Skillshop · 3 study sections",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Google Skillshop and choose the standard certification. Use the recommended training and pass the required assessment. Download the certificate under My Activities in the Courses tab.",
+    "info": "https://support.google.com/skillshop/answer/14744470?hl=en",
+    "exam": true,
+    "topics": "digital marketing data analytics advertising"
+  },
+  "mathworks-machine-learning": {
+    "x": "MathWorks",
+    "t": "Machine Learning Onramp",
+    "u": "https://matlabacademy.mathworks.com/details/machine-learning-onramp/machinelearning",
+    "tag": "Free certificate",
+    "l": "Interactive · Self-paced",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Use a free MathWorks account to finish the interactive Onramp exercises in your browser. Open your course progress page to download the completion certificate.",
+    "info": "https://blogs.mathworks.com/matlab/2025/09/11/learning-matlab-in-2025/",
+    "topics": "MATLAB"
+  },
+  "mathworks-deep-learning": {
+    "x": "MathWorks",
+    "t": "Deep Learning Onramp",
+    "u": "https://matlabacademy.mathworks.com/details/deep-learning-onramp/deeplearning",
+    "tag": "Free certificate",
+    "l": "Interactive · Self-paced",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Use a free MathWorks account to finish the interactive Onramp exercises in your browser. Open your course progress page to download the completion certificate.",
+    "info": "https://blogs.mathworks.com/matlab/2025/09/11/learning-matlab-in-2025/",
+    "topics": "MATLAB CNN neural networks computer vision"
+  },
+  "mathworks-image-processing": {
+    "x": "MathWorks",
+    "t": "Image Processing Onramp",
+    "u": "https://matlabacademy.mathworks.com/details/image-processing-onramp/imageprocessing",
+    "tag": "Free certificate",
+    "l": "Interactive · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Use a free MathWorks account to finish the interactive Onramp exercises in your browser. Open your course progress page to download the completion certificate.",
+    "info": "https://blogs.mathworks.com/matlab/2025/09/11/learning-matlab-in-2025/",
+    "topics": "MATLAB"
+  },
+  "mathworks-signals": {
+    "x": "MathWorks",
+    "t": "Signal Processing Onramp",
+    "u": "https://matlabacademy.mathworks.com/details/signal-processing-onramp/signalprocessing",
+    "tag": "Free certificate",
+    "l": "Interactive · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Use a free MathWorks account to finish the interactive Onramp exercises in your browser. Open your course progress page to download the completion certificate.",
+    "info": "https://blogs.mathworks.com/matlab/2025/09/11/learning-matlab-in-2025/",
+    "topics": "MATLAB"
+  },
+  "mathworks-apps": {
+    "x": "MathWorks",
+    "t": "App Building Onramp",
+    "u": "https://matlabacademy.mathworks.com/details/app-building-onramp/orab",
+    "tag": "Free certificate",
+    "l": "Interactive · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Use a free MathWorks account to finish the interactive Onramp exercises in your browser. Open your course progress page to download the completion certificate.",
+    "info": "https://blogs.mathworks.com/matlab/2025/09/11/learning-matlab-in-2025/",
+    "topics": "MATLAB"
+  },
+  "tau-python": {
+    "x": "Applitools",
+    "t": "Python Programming",
+    "u": "https://testautomationu.applitools.com/python-tutorial/index.html",
+    "tag": "Free certificate",
+    "l": "Test Automation University",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Test Automation University before starting. Finish the chapters and their quizzes to earn a free certificate of completion.",
+    "info": "https://testautomationu.applitools.com/",
+    "topics": "QA software testing"
+  },
+  "tau-api": {
+    "x": "Applitools",
+    "t": "API Testing in Python",
+    "u": "https://testautomationu.applitools.com/python-api-testing/",
+    "tag": "Free certificate",
+    "l": "Test Automation University",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Test Automation University before starting. Finish the chapters and their quizzes to earn a free certificate of completion.",
+    "info": "https://testautomationu.applitools.com/",
+    "topics": "QA software testing"
+  },
+  "tau-selenium-python": {
+    "x": "Applitools",
+    "t": "Selenium WebDriver with Python",
+    "u": "https://testautomationu.applitools.com/selenium-webdriver-python-tutorial/index.html",
+    "tag": "Free certificate",
+    "l": "Test Automation University",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Test Automation University before starting. Finish the chapters and their quizzes to earn a free certificate of completion.",
+    "info": "https://testautomationu.applitools.com/",
+    "topics": "QA software testing"
+  },
+  "tau-selenium-java": {
+    "x": "Applitools",
+    "t": "Selenium WebDriver with Java",
+    "u": "https://testautomationu.applitools.com/selenium-webdriver-tutorial-java/",
+    "tag": "Free certificate",
+    "l": "Test Automation University",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Test Automation University before starting. Finish the chapters and their quizzes to earn a free certificate of completion.",
+    "info": "https://testautomationu.applitools.com/",
+    "topics": "QA software testing"
+  },
+  "tau-robot": {
+    "x": "Applitools",
+    "t": "Robot Framework",
+    "u": "https://testautomationu.applitools.com/robot-framework-tutorial/index.html",
+    "tag": "Free certificate",
+    "l": "Test Automation University",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Test Automation University before starting. Finish the chapters and their quizzes to earn a free certificate of completion.",
+    "info": "https://testautomationu.applitools.com/",
+    "topics": "QA software testing"
+  },
+  "tau-jenkins": {
+    "x": "Applitools",
+    "t": "Continuous Integration with Jenkins",
+    "u": "https://testautomationu.applitools.com/jenkins-tutorial/",
+    "tag": "Free certificate",
+    "l": "Test Automation University",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Test Automation University before starting. Finish the chapters and their quizzes to earn a free certificate of completion.",
+    "info": "https://testautomationu.applitools.com/",
+    "topics": "QA software testing CI/CD DevOps"
+  },
+  "tau-git": {
+    "x": "Applitools",
+    "t": "Git Source Control",
+    "u": "https://testautomationu.applitools.com/git-tutorial/",
+    "tag": "Free certificate",
+    "l": "Test Automation University",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Test Automation University before starting. Finish the chapters and their quizzes to earn a free certificate of completion.",
+    "info": "https://testautomationu.applitools.com/",
+    "topics": "QA software testing"
+  },
+  "semrush-seo": {
+    "x": "Semrush",
+    "t": "Beginner SEO with Semrush",
+    "u": "https://www.semrush.com/academy/courses/seo-essentials-with-semrush/",
+    "tag": "Free certificate",
+    "l": "Academy · Final exam",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Create a free Semrush Academy account, complete the lessons and pass the final exam. Download the personalized certificate or find it in your email.",
+    "info": "https://www.semrush.com/academy/certification/",
+    "topics": "digital marketing search engine optimization"
+  },
+  "semrush-ai": {
+    "x": "Semrush",
+    "t": "SEO, Content and Social Media with AI",
+    "u": "https://www.semrush.com/academy/courses/how-to-do-seo-content-and-social-faster-with-ai/",
+    "tag": "Free certificate",
+    "l": "Academy · Final exam",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Create a free Semrush Academy account, complete the lessons and pass the final exam. Download the personalized certificate or find it in your email.",
+    "info": "https://www.semrush.com/academy/certification/",
+    "topics": "digital marketing search engine optimization"
+  },
+  "semrush-search": {
+    "x": "Semrush",
+    "t": "Off-Page SEO and AI Search Essentials",
+    "u": "https://www.semrush.com/academy/courses/off-page-seo-and-ai-search-essentials-with-semrush/",
+    "tag": "Free certificate",
+    "l": "Academy · Final exam",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Create a free Semrush Academy account, complete the lessons and pass the final exam. Download the personalized certificate or find it in your email.",
+    "info": "https://www.semrush.com/academy/certification/",
+    "topics": "digital marketing search engine optimization"
+  },
+  "semrush-toolkit": {
+    "x": "Semrush",
+    "t": "SEO Toolkit Crash Course",
+    "u": "https://www.semrush.com/academy/courses/seo-toolkit-crash-course/",
+    "tag": "Free certificate",
+    "l": "Academy · Final exam",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Create a free Semrush Academy account, complete the lessons and pass the final exam. Download the personalized certificate or find it in your email.",
+    "info": "https://www.semrush.com/academy/certification/",
+    "topics": "digital marketing search engine optimization"
+  },
+  "cursa-python": {
+    "x": "Cursa",
+    "t": "Python Programming",
+    "u": "https://cursa.app/en/free-course/python-dic",
+    "tag": "Free certificate",
+    "l": "6 hr 13 min · App required",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Watch all the videos and complete the required modules. You can study on the web, but you need the free Cursa mobile app to issue the digital certificate. Sign in with the same account on both devices.",
+    "info": "https://cursa.app/en/certificate"
+  },
+  "cursa-git": {
+    "x": "Cursa",
+    "t": "Git and GitHub",
+    "u": "https://cursa.app/en/free-course/git-and-github-chig",
+    "tag": "Free certificate",
+    "l": "4 hr 2 min · App required",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Watch all the videos and complete the required modules. You can study on the web, but you need the free Cursa mobile app to issue the digital certificate. Sign in with the same account on both devices.",
+    "info": "https://cursa.app/en/certificate"
+  },
+  "cursa-flutter": {
+    "x": "Cursa",
+    "t": "Flutter for Beginners",
+    "u": "https://cursa.app/en/free-course/flutter-course-for-beginners-ddbb",
+    "tag": "Free certificate",
+    "l": "37 hr 8 min · App required",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Watch all the videos and complete the required modules. You can study on the web, but you need the free Cursa mobile app to issue the digital certificate. Sign in with the same account on both devices.",
+    "info": "https://cursa.app/en/certificate"
+  },
+  "cursa-data": {
+    "x": "Cursa",
+    "t": "Data Science",
+    "u": "https://cursa.app/en/free-course/data-science-full-course-cfbh",
+    "tag": "Free certificate",
+    "l": "11 hr 22 min · App required",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Watch all the videos and complete the required modules. You can study on the web, but you need the free Cursa mobile app to issue the digital certificate. Sign in with the same account on both devices.",
+    "info": "https://cursa.app/en/certificate"
+  },
+  "cursa-ml": {
+    "x": "Cursa",
+    "t": "Machine Learning Tutorial",
+    "u": "https://cursa.app/en/free-course/machine-learning-tutorial-chga",
+    "tag": "Free certificate",
+    "l": "10 hr 20 min · App required",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Watch all the videos and complete the required modules. You can study on the web, but you need the free Cursa mobile app to issue the digital certificate. Sign in with the same account on both devices.",
+    "info": "https://cursa.app/en/certificate"
+  },
+  "scaler-agentic-ai": {
+    "x": "Scaler",
+    "t": "Agentic AI · Agent Memory and Skills",
+    "u": "https://www.scaler.com/topics/course/agentic-ai/",
+    "tag": "Free certificate",
+    "l": "1 hr 9 min · Beginner",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Scaler Topics. Finish all modules and the required coding challenges to earn the free course certificate.",
+    "info": "https://www.scaler.com/topics/courses/",
+    "topics": "RAG agents"
+  },
+  "scaler-cpp": {
+    "x": "Scaler",
+    "t": "C++ for Beginners",
+    "u": "https://www.scaler.com/topics/course/cpp-beginners/",
+    "tag": "Free certificate",
+    "l": "9 hr 24 min · Beginner",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Scaler Topics. Finish all modules and the required coding challenges to earn the free course certificate.",
+    "info": "https://www.scaler.com/topics/courses/",
+    "topics": "CPP OOP"
+  },
+  "scaler-cpp-dsa": {
+    "x": "Scaler",
+    "t": "Data Structures and Algorithms in C++",
+    "u": "https://www.scaler.com/topics/course/cpp-data-structures/",
+    "tag": "Free certificate",
+    "l": "13 hr 21 min · Intermediate",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Scaler Topics. Finish all modules and the required coding challenges to earn the free course certificate.",
+    "info": "https://www.scaler.com/topics/courses/",
+    "topics": "DSA CPP"
+  },
+  "scaler-dp": {
+    "x": "Scaler",
+    "t": "Dynamic Programming",
+    "u": "https://www.scaler.com/topics/course/dynamic-programming/",
+    "tag": "Free certificate",
+    "l": "1 hr 56 min · Intermediate",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Scaler Topics. Finish all modules and the required coding challenges to earn the free course certificate.",
+    "info": "https://www.scaler.com/topics/courses/",
+    "topics": "DSA algorithms"
+  },
+  "scaler-java": {
+    "x": "Scaler",
+    "t": "Java for Beginners",
+    "u": "https://www.scaler.com/topics/course/java-beginners/",
+    "tag": "Free certificate",
+    "l": "8 hr 9 min · Beginner",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Scaler Topics. Finish all modules and the required coding challenges to earn the free course certificate.",
+    "info": "https://www.scaler.com/topics/courses/",
+    "topics": "OOP"
+  },
+  "scaler-java-dsa": {
+    "x": "Scaler",
+    "t": "Data Structures and Algorithms in Java",
+    "u": "https://www.scaler.com/topics/course/dsa-beginners-java/",
+    "tag": "Free certificate",
+    "l": "9 hr 7 min · Intermediate",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Scaler Topics. Finish all modules and the required coding challenges to earn the free course certificate.",
+    "info": "https://www.scaler.com/topics/courses/",
+    "topics": "DSA"
+  },
+  "scaler-dbms": {
+    "x": "Scaler",
+    "t": "Database Management Systems",
+    "u": "https://www.scaler.com/topics/course/dbms/",
+    "tag": "Free certificate",
+    "l": "29 hr 17 min · Beginner",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Scaler Topics. Finish all modules and the required coding challenges to earn the free course certificate.",
+    "info": "https://www.scaler.com/topics/courses/",
+    "topics": "DBMS SQL"
+  },
+  "scaler-sql": {
+    "x": "Scaler",
+    "t": "SQL Using MySQL",
+    "u": "https://www.scaler.com/topics/course/sql-using-mysql-course/",
+    "tag": "Free certificate",
+    "l": "4 hr 50 min · Beginner",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Scaler Topics. Finish all modules and the required coding challenges to earn the free course certificate.",
+    "info": "https://www.scaler.com/topics/courses/",
+    "topics": "database"
+  },
+  "scaler-js": {
+    "x": "Scaler",
+    "t": "JavaScript for Beginners",
+    "u": "https://www.scaler.com/topics/course/javascript-beginners/",
+    "tag": "Free certificate",
+    "l": "10 hr 14 min · Beginner",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Scaler Topics. Finish all modules and the required coding challenges to earn the free course certificate.",
+    "info": "https://www.scaler.com/topics/courses/",
+    "topics": "web development JS"
+  },
+  "scaler-python": {
+    "x": "Scaler",
+    "t": "Python for Beginners",
+    "u": "https://www.scaler.com/topics/course/python-for-beginners/",
+    "tag": "Free certificate",
+    "l": "9 hr 44 min · Beginner",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Scaler Topics. Finish all modules and the required coding challenges to earn the free course certificate.",
+    "info": "https://www.scaler.com/topics/courses/",
+    "topics": "programming"
+  },
+  "scaler-python-sql": {
+    "x": "Scaler",
+    "t": "Python and SQL for Data Science",
+    "u": "https://www.scaler.com/topics/course/python-sql-data-science/",
+    "tag": "Free certificate",
+    "l": "14 hr 46 min · Beginner",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Scaler Topics. Finish all modules and the required coding challenges to earn the free course certificate.",
+    "info": "https://www.scaler.com/topics/courses/",
+    "topics": "data analytics"
+  },
+  "scaler-design": {
+    "x": "Scaler",
+    "t": "Instagram System Design",
+    "u": "https://www.scaler.com/topics/course/instagram-system-design/",
+    "tag": "Free certificate",
+    "l": "1 hr 34 min · Advanced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Sign in to Scaler Topics. Finish all modules and the required coding challenges to earn the free course certificate.",
+    "info": "https://www.scaler.com/topics/courses/",
+    "topics": "software architecture"
+  },
+  "av-rag-intro": {
+    "x": "Analytics Vidhya",
+    "t": "Building Your First RAG System",
+    "u": "https://courses.analyticsvidhya.com/courses/building-your-first-rag-system-free-course",
+    "tag": "Free certificate",
+    "l": "Self-paced · Online",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free course with an Analytics Vidhya account. Finish each lesson and any required quizzes to earn the completion certificate.",
+    "topics": "retrieval augmented generation LLM embeddings"
+  },
+  "av-rag-projects": {
+    "x": "Analytics Vidhya",
+    "t": "Real World Projects on RAG",
+    "u": "https://www.analyticsvidhya.com/courses/real-world-projects-on-rag/",
+    "tag": "Free certificate",
+    "l": "5 hr · Intermediate",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free course with an Analytics Vidhya account. Finish each lesson and any required quizzes to earn the completion certificate.",
+    "topics": "retrieval augmented generation LangChain LlamaIndex"
+  },
+  "av-llmops": {
+    "x": "Analytics Vidhya",
+    "t": "LLMOps · Build, Deploy and Scale RAG Systems",
+    "u": "https://www.analyticsvidhya.com/courses/llmops-in-action-build-deploy-and-scale-rag-powered-ai-systems/",
+    "tag": "Free certificate",
+    "l": "2 hr · Intermediate",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free course with an Analytics Vidhya account. Finish each lesson and any required quizzes to earn the completion certificate.",
+    "topics": "deployment LLM retrieval"
+  },
+  "av-graph-rag": {
+    "x": "Analytics Vidhya",
+    "t": "Graph RAG · Knowledge Graphs for Retrieval",
+    "u": "https://www.analyticsvidhya.com/courses/graph-rag-build-knowledge-graph-powered-retrieval-systems/",
+    "tag": "Free certificate",
+    "l": "1 hr 30 min · Intermediate",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free course with an Analytics Vidhya account. Finish each lesson and any required quizzes to earn the completion certificate.",
+    "topics": "GraphRAG search LLM"
+  },
+  "av-langgraph": {
+    "x": "Analytics Vidhya",
+    "t": "Foundations of LangGraph",
+    "u": "https://www.analyticsvidhya.com/courses/foundations-of-langgraph/",
+    "tag": "Free certificate",
+    "l": "Self-paced · Beginner",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free course with an Analytics Vidhya account. Finish each lesson and any required quizzes to earn the completion certificate.",
+    "topics": "AI agents Python"
+  },
+  "av-forecasting-dl": {
+    "x": "Analytics Vidhya",
+    "t": "Modeling Time Series Data with Deep Learning",
+    "u": "https://www.analyticsvidhya.com/courses/modeling-time-series-data-deep-learning/",
+    "tag": "Free certificate",
+    "l": "1 hr · Intermediate",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free course with an Analytics Vidhya account. Finish each lesson and any required quizzes to earn the completion certificate.",
+    "topics": "time-series forecasting neural networks"
+  },
+  "av-langchain": {
+    "x": "Analytics Vidhya",
+    "t": "LangChain Fundamentals",
+    "u": "https://www.analyticsvidhya.com/courses/langchain-fundamentals/",
+    "tag": "Free certificate",
+    "l": "2 hr 30 min · Intermediate",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free course with an Analytics Vidhya account. Finish each lesson and any required quizzes to earn the completion certificate.",
+    "topics": "LLM workflows"
+  },
+  "av-retrieval-eval": {
+    "x": "Analytics Vidhya",
+    "t": "Building and Evaluating RAG Systems",
+    "u": "https://www.analyticsvidhya.com/courses/building-and-evaluating-rag-system/",
+    "tag": "Free certificate",
+    "l": "2 hr · Intermediate",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free course with an Analytics Vidhya account. Finish each lesson and any required quizzes to earn the completion certificate.",
+    "topics": "evaluation retrieval augmented generation"
+  },
+  "av-ml-pipelines": {
+    "x": "Analytics Vidhya",
+    "t": "Building ML Pipelines with MLflow and DVC",
+    "u": "https://www.analyticsvidhya.com/courses/building-ml-pipelines-using-mlflow-and-dvc/",
+    "tag": "Free certificate",
+    "l": "2 hr · Intermediate",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free course with an Analytics Vidhya account. Finish each lesson and any required quizzes to earn the completion certificate.",
+    "topics": "MLOps data science machine learning"
+  },
+  "av-fastapi": {
+    "x": "Analytics Vidhya",
+    "t": "Model Deployment Using FastAPI",
+    "u": "https://www.analyticsvidhya.com/courses/model-deployment-using-fastapi/",
+    "tag": "Free certificate",
+    "l": "1 hr · Intermediate",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free course with an Analytics Vidhya account. Finish each lesson and any required quizzes to earn the completion certificate.",
+    "topics": "Python API ML MLOps"
+  },
+  "av-openai-agents": {
+    "x": "Analytics Vidhya",
+    "t": "Demystifying the OpenAI Agents SDK",
+    "u": "https://www.analyticsvidhya.com/courses/demystifying-openai-agents-sdk/",
+    "tag": "Free certificate",
+    "l": "30 min · Beginner",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free course with an Analytics Vidhya account. Finish each lesson and any required quizzes to earn the completion certificate.",
+    "topics": "agentic AI"
+  },
+  "av-pandas": {
+    "x": "Analytics Vidhya",
+    "t": "Pandas for Data Analysis in Python",
+    "u": "https://www.analyticsvidhya.com/courses/pandas-for-data-analysis-in-python/",
+    "tag": "Free certificate",
+    "l": "1 hr · Beginner",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free course with an Analytics Vidhya account. Finish each lesson and any required quizzes to earn the completion certificate.",
+    "topics": "analytics"
+  },
+  "av-time-series": {
+    "x": "Analytics Vidhya",
+    "t": "Time Series Forecasting Using Python",
+    "u": "https://www.analyticsvidhya.com/courses/creating-time-series-forecast-using-python/",
+    "tag": "Free certificate",
+    "l": "30 min · Intermediate",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free course with an Analytics Vidhya account. Finish each lesson and any required quizzes to earn the completion certificate.",
+    "topics": "time-series prediction machine learning"
+  },
+  "upgrad-excel": {
+    "x": "upGrad",
+    "t": "Data Analysis with Excel",
+    "u": "https://www.upgrad.com/free-courses/data-science/excel-for-data-analysis-course-free/",
+    "tag": "Free certificate",
+    "l": "9 hr · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free upGrad course. Finish the required modules and assignments to receive the digital completion certificate.",
+    "info": "https://www.upgrad.com/free-courses/",
+    "topics": "analytics spreadsheet"
+  },
+  "upgrad-prompt": {
+    "x": "upGrad",
+    "t": "Prompt Engineering with ChatGPT",
+    "u": "https://www.upgrad.com/free-courses/chatgpt-and-ai/advanced-prompt-engineering-course-free-with-chatgpt/",
+    "tag": "Free certificate",
+    "l": "2 hr · Self-paced",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free upGrad course. Finish the required modules and assignments to receive the digital completion certificate.",
+    "info": "https://www.upgrad.com/free-courses/",
+    "topics": "generative AI LLM"
+  },
+  "upgrad-cloud": {
+    "x": "upGrad",
+    "t": "Cloud Computing Fundamentals",
+    "u": "https://www.upgrad.com/free-courses/it-technology/fundamentals-of-cloud-computing-free-course/",
+    "tag": "Free certificate",
+    "l": "2 hr · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free upGrad course. Finish the required modules and assignments to receive the digital completion certificate.",
+    "info": "https://www.upgrad.com/free-courses/",
+    "topics": "infrastructure"
+  },
+  "upgrad-dev": {
+    "x": "upGrad",
+    "t": "ChatGPT for Developers",
+    "u": "https://www.upgrad.com/free-courses/chatgpt-and-ai/chatgpt-for-developers-course-free/",
+    "tag": "Free certificate",
+    "l": "2 hr · Self-paced",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free upGrad course. Finish the required modules and assignments to receive the digital completion certificate.",
+    "info": "https://www.upgrad.com/free-courses/",
+    "topics": "generative AI coding"
+  },
+  "upgrad-case-study": {
+    "x": "upGrad",
+    "t": "Case Study with Tableau, Python and SQL",
+    "u": "https://www.upgrad.com/free-courses/data-science/free-course-on-python-tableau-sql-case-study/",
+    "tag": "Free certificate",
+    "l": "10 hr · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free upGrad course. Finish the required modules and assignments to receive the digital completion certificate.",
+    "info": "https://www.upgrad.com/free-courses/",
+    "topics": "data analytics visualization"
+  },
+  "upgrad-python": {
+    "x": "upGrad",
+    "t": "Python Libraries · NumPy, Matplotlib and Pandas",
+    "u": "https://www.upgrad.com/free-courses/data-science/python-libraries-numpy-matplotlib-pandas-free-course/",
+    "tag": "Free certificate",
+    "l": "15 hr · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free upGrad course. Finish the required modules and assignments to receive the digital completion certificate.",
+    "info": "https://www.upgrad.com/free-courses/",
+    "topics": "data science analytics visualization"
+  },
+  "upgrad-commerce": {
+    "x": "upGrad",
+    "t": "E-commerce Pricing and Marketing Analytics",
+    "u": "https://www.upgrad.com/free-courses/data-science/data-science-for-e-commerce-free-course/",
+    "tag": "Free certificate",
+    "l": "13 hr · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free upGrad course. Finish the required modules and assignments to receive the digital completion certificate.",
+    "info": "https://www.upgrad.com/free-courses/",
+    "topics": "data science A/B testing"
+  },
+  "upgrad-regression": {
+    "x": "upGrad",
+    "t": "Linear Regression",
+    "u": "https://www.upgrad.com/free-courses/data-science/linear-regression-course-free/",
+    "tag": "Free certificate",
+    "l": "21 hr · Self-paced",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free upGrad course. Finish the required modules and assignments to receive the digital completion certificate.",
+    "info": "https://www.upgrad.com/free-courses/",
+    "topics": "machine learning supervised learning prediction"
+  },
+  "upgrad-clustering": {
+    "x": "upGrad",
+    "t": "Clustering and Unsupervised Learning",
+    "u": "https://www.upgrad.com/free-courses/data-science/clustering-unsupervised-learning-course-free/",
+    "tag": "Free certificate",
+    "l": "11 hr · Self-paced",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free upGrad course. Finish the required modules and assignments to receive the digital completion certificate.",
+    "info": "https://www.upgrad.com/free-courses/",
+    "topics": "machine learning data science"
+  },
+  "upgrad-nlp": {
+    "x": "upGrad",
+    "t": "Introduction to Natural Language Processing",
+    "u": "https://www.upgrad.com/free-courses/data-science/introduction-to-natural-language-processing-free-course/",
+    "tag": "Free certificate",
+    "l": "11 hr · Self-paced",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free upGrad course. Finish the required modules and assignments to receive the digital completion certificate.",
+    "info": "https://www.upgrad.com/free-courses/",
+    "topics": "NLP text analysis"
+  },
+  "upgrad-statistics": {
+    "x": "upGrad",
+    "t": "Hypothesis Testing",
+    "u": "https://www.upgrad.com/free-courses/data-science/hypothesis-testing-course-free/",
+    "tag": "Free certificate",
+    "l": "11 hr · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free upGrad course. Finish the required modules and assignments to receive the digital completion certificate.",
+    "info": "https://www.upgrad.com/free-courses/",
+    "topics": "statistics data science"
+  },
+  "upgrad-react": {
+    "x": "upGrad",
+    "t": "React.js for Beginners",
+    "u": "https://www.upgrad.com/free-courses/it-technology/reactjs-free-course-for-beginners/",
+    "tag": "Free certificate",
+    "l": "14 hr · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free upGrad course. Finish the required modules and assignments to receive the digital completion certificate.",
+    "info": "https://www.upgrad.com/free-courses/",
+    "topics": "frontend web development JavaScript"
+  },
+  "upgrad-node": {
+    "x": "upGrad",
+    "t": "Node.js for Beginners",
+    "u": "https://www.upgrad.com/free-courses/it-technology/node-js-course-free-for-beginners/",
+    "tag": "Free certificate",
+    "l": "14 hr · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Enroll in the free upGrad course. Finish the required modules and assignments to receive the digital completion certificate.",
+    "info": "https://www.upgrad.com/free-courses/",
+    "topics": "backend web development JavaScript"
+  },
+  "intellipaat-r": {
+    "x": "Intellipaat",
+    "t": "R Programming",
+    "u": "https://intellipaat.com/academy/course/r-programming-free-course/",
+    "tag": "Free certificate",
+    "l": "3 hr · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Choose Start Learning for Free on Intellipaat Academy. Finish the lessons and required assessments to earn the Intellipaat completion certificate.",
+    "info": "https://intellipaat.com/academy/",
+    "topics": "data science"
+  },
+  "intellipaat-aws": {
+    "x": "Intellipaat",
+    "t": "AWS Cloud Basics",
+    "u": "https://intellipaat.com/academy/course/aws-free-course/",
+    "tag": "Free certificate",
+    "l": "4 hr · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Choose Start Learning for Free on Intellipaat Academy. Finish the lessons and required assessments to earn the Intellipaat completion certificate. The cloud vendor’s professional exam is separate.",
+    "info": "https://intellipaat.com/academy/",
+    "topics": "cloud computing Amazon Web Services"
+  },
+  "intellipaat-devops": {
+    "x": "Intellipaat",
+    "t": "DevOps Fundamentals",
+    "u": "https://intellipaat.com/academy/course/devops-free-course/",
+    "tag": "Free certificate",
+    "l": "4 hr · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Choose Start Learning for Free on Intellipaat Academy. Finish the lessons and required assessments to earn the Intellipaat completion certificate.",
+    "info": "https://intellipaat.com/academy/",
+    "topics": "CI/CD"
+  },
+  "intellipaat-stats": {
+    "x": "Intellipaat",
+    "t": "Statistics for Data Science",
+    "u": "https://intellipaat.com/academy/course/statistics-for-data-science-free-course/",
+    "tag": "Free certificate",
+    "l": "2 hr · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Choose Start Learning for Free on Intellipaat Academy. Finish the lessons and required assessments to earn the Intellipaat completion certificate.",
+    "info": "https://intellipaat.com/academy/",
+    "topics": "analytics"
+  },
+  "intellipaat-azure": {
+    "x": "Intellipaat",
+    "t": "Microsoft Azure Fundamentals",
+    "u": "https://intellipaat.com/academy/course/free-microsoft-azure-certification-course/",
+    "tag": "Free certificate",
+    "l": "20 hr · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Choose Start Learning for Free on Intellipaat Academy. Finish the lessons and required assessments to earn the Intellipaat completion certificate. The cloud vendor’s professional exam is separate.",
+    "info": "https://intellipaat.com/academy/",
+    "topics": "cloud computing"
+  },
+  "intellipaat-tableau": {
+    "x": "Intellipaat",
+    "t": "Tableau for Beginners",
+    "u": "https://intellipaat.com/academy/course/tableau-free-course/",
+    "tag": "Free certificate",
+    "l": "12 hr · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Choose Start Learning for Free on Intellipaat Academy. Finish the lessons and required assessments to earn the Intellipaat completion certificate.",
+    "info": "https://intellipaat.com/academy/",
+    "topics": "data visualization analytics"
+  },
+  "intellipaat-numpy": {
+    "x": "Intellipaat",
+    "t": "NumPy and SciPy",
+    "u": "https://intellipaat.com/academy/course/numpy-scipy-free-course/",
+    "tag": "Free certificate",
+    "l": "3 hr · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Choose Start Learning for Free on Intellipaat Academy. Finish the lessons and required assessments to earn the Intellipaat completion certificate.",
+    "info": "https://intellipaat.com/academy/",
+    "topics": "Python data science"
+  },
+  "intellipaat-pandas": {
+    "x": "Intellipaat",
+    "t": "Python Pandas",
+    "u": "https://intellipaat.com/academy/course/pandas-free-course/",
+    "tag": "Free certificate",
+    "l": "3 hr · Self-paced",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Choose Start Learning for Free on Intellipaat Academy. Finish the lessons and required assessments to earn the Intellipaat completion certificate.",
+    "info": "https://intellipaat.com/academy/",
+    "topics": "data analysis"
+  },
+  "intellipaat-dl": {
+    "x": "Intellipaat",
+    "t": "Neural Networks and Deep Learning",
+    "u": "https://intellipaat.com/academy/course/neural-networks-and-deep-learning-free-course/",
+    "tag": "Free certificate",
+    "l": "5 hr · Self-paced",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Choose Start Learning for Free on Intellipaat Academy. Finish the lessons and required assessments to earn the Intellipaat completion certificate.",
+    "info": "https://intellipaat.com/academy/",
+    "topics": "machine learning"
+  },
+  "intellipaat-tensorflow": {
+    "x": "Intellipaat",
+    "t": "Machine Learning with TensorFlow",
+    "u": "https://intellipaat.com/academy/course/ml-with-tensorflow-free-course/",
+    "tag": "Free certificate",
+    "l": "4 hr · Self-paced",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Choose Start Learning for Free on Intellipaat Academy. Finish the lessons and required assessments to earn the Intellipaat completion certificate.",
+    "info": "https://intellipaat.com/academy/",
+    "topics": "Python ML"
+  },
+  "intellipaat-time-series": {
+    "x": "Intellipaat",
+    "t": "Time Series Analysis with Machine Learning",
+    "u": "https://intellipaat.com/academy/course/time-series-analysis-in-machine-learning-free-course/",
+    "tag": "Free certificate",
+    "l": "2 hr · Self-paced",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Choose Start Learning for Free on Intellipaat Academy. Finish the lessons and required assessments to earn the Intellipaat completion certificate.",
+    "info": "https://intellipaat.com/academy/",
+    "topics": "forecasting time-series prediction"
+  },
+  "pendo-ai-agents": {
+    "x": "Pendo",
+    "t": "How to Build Impactful AI Agents Without Losing Your Head",
+    "u": "https://www.pendo.io/learninglab/course/ai-agents/",
+    "tag": "Free certificate",
+    "l": "6 modules · 33 lessons",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Join Pendo Learning Lab for free, work through the six modules and pass the module quizzes. You can then share your verifiable certificate.",
+    "info": "https://www.pendo.io/learninglab/",
+    "topics": "agentic AI product management"
+  },
+  "pendo-product-ai": {
+    "x": "Pendo",
+    "t": "Becoming an AI-native Product Manager",
+    "u": "https://www.pendo.io/learninglab/course/malleable-software/",
+    "tag": "Free certificate",
+    "l": "6 modules · 29 lessons",
+    "ai": true,
+    "checked": "2026-12-19",
+    "certificate": "Join Pendo Learning Lab for free, work through the six modules and pass the module quizzes. You can then share your verifiable certificate.",
+    "info": "https://www.pendo.io/learninglab/",
+    "topics": "product management development"
+  },
+  "pendo-product-judgment": {
+    "x": "Pendo",
+    "t": "Product Judgment with Incomplete Data",
+    "u": "https://www.pendo.io/learninglab/course/product-judgement/",
+    "tag": "Free certificate",
+    "l": "6 modules · 20 lessons",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Join Pendo Learning Lab for free, work through the six modules and pass the module quizzes. You can then share your verifiable certificate.",
+    "info": "https://www.pendo.io/learninglab/",
+    "topics": "product management decision making"
+  },
+  "scrum-fundamentals": {
+    "x": "SCRUMstudy",
+    "t": "Scrum Fundamentals Certified",
+    "u": "https://www.scrumstudy.com/certification/scrum-fundamentals-certified",
+    "tag": "Free certificate",
+    "l": "40 questions · 1 hr exam",
+    "ai": false,
+    "checked": "2026-12-19",
+    "certificate": "Register for free primary membership. Review the videos and study guides, then answer at least 30 of 40 questions correctly on the free online exam. SCRUMstudy records your certification in its registry.",
+    "exam": true,
+    "topics": "Agile software development project management SFC"
+  }
+}

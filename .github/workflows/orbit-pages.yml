@@ -1,0 +1,85 @@
+name: Orbit daily refresh and deploy
+
+on:
+  push:
+  workflow_dispatch:
+  schedule:
+    # GitHub interprets this in UTC. 02:30 UTC is 08:00 in India.
+    - cron: '30 2 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: orbit-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check GitHub Pages configuration
+        uses: actions/configure-pages@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Restore the last validated snapshot
+        uses: actions/cache@v5
+        with:
+          path: .orbit-cache/feed.json
+          key: orbit-feed-v3-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            orbit-feed-v3-
+      - name: Install the locked dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Refresh the public listings
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            python3 refresh.py --cache .orbit-cache/feed.json --on-push
+          else
+            python3 refresh.py --cache .orbit-cache/feed.json
+          fi
+      - name: Verify data, filters, dates and asset paths
+        run: |
+          python3 refresh.py --check
+          python3 -m unittest discover -s tests -v
+          npm run check
+          npm test
+          npm run build
+          python3 tests/check_build.py
+      - name: Keep the validated snapshot for future refreshes
+        run: |
+          mkdir -p .orbit-cache
+          cp public/feed.json .orbit-cache/feed.json
+          python3 tests/summary.py >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload only the static site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish Orbit
+        id: deployment
+        uses: actions/deploy-pages@v5

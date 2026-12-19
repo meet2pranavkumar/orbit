@@ -1,0 +1,90 @@
+# skill | term pattern | foundation | applied course | practice deliverable
+Python|python(?:3)?|python|kpython|Read a CSV, reject invalid records and test the summary on empty input.
+SQL|sql|sql|kadvsql|Join three tables and verify your totals using a second query.
+Java|java|java|algo|Model an inventory service with classes, interfaces and validation tests.
+C++|c\+\+|cpp|algo|Build a small cache and compare lookups in a vector and a hash map.
+C|(?-i:C)(?!\+|#|\s+(?:suite|level|round|funding))|cs|os|Implement a growable array, checking bounds and releasing allocated memory.
+C#|c#|csharp|algo|Write a typed expense tracker and test its input validation.
+Go|golang|go|dist|Write a concurrent URL checker with a timeout and a worker limit.
+Ruby|ruby|ruby|rails|Model a set of bookings and add validation for overlapping dates.
+Rust|rust|rust|os|Write a log parser that handles malformed records without panics.
+R|(?-i:R)(?!\s*&\s*D)|r|statistics|Summarise a dataset and graph a confidence interval.
+JavaScript|javascript|jsweb|js|Build a sortable list with fetch, loading states and recoverable errors.
+TypeScript|typescript|jsweb|ts|Type an API response and test handling of optional fields.
+HTML|html5?|html|cssweb|Rebuild a responsive landing page using accessible semantic elements.
+CSS|css3?|cssweb|design|Create a grid that works at 360px, 768px and desktop widths.
+React|react(?:\.js|js)?|js|react|Build a filterable dashboard with reusable components and keyboard controls.
+Node.js|node\.?js|js|node|Implement a paginated endpoint with input validation and tests.
+Web development|web development|foundations|web|Create an accessible site with forms, storage and a clear empty state.
+APIs|(?:rest(?:ful)?|web|http) apis?|apis|full|Build a small client showing loading, success, empty and error states.
+Android|android|java|android|Make a two-screen app that restores its state after rotation.
+Kotlin|kotlin|android|android|Build a Compose form with state and an input validation test.
+Swift|swift|swift|swift|Build a SwiftUI list with a detail view and persistent preferences.
+iOS|ios|swift|swift|Create a small iOS app with navigation and accessible labels.
+Data structures & algorithms|data structures?|cs|algo|Solve three array and graph problems. Explain time and space complexity.
+Object-oriented design|object[- ]oriented (?:design|programming)|java|cs|Use composition and a shared interface to support two interchangeable implementations.
+Git|git(?:hub)?|git|cicd|Submit a pull request and resolve a merge conflict on a practice branch.
+Testing|(?:unit|integration|software|automated|end.to.end) test(?:ing|s)?|test|cicd|Write tests for the happy path, a boundary and a failure. Automate the suite.
+Linux|linux|linux|os|Use shell tools to filter logs and find the three most frequent errors.
+Operating systems|operating systems?|cs|os|Simulate a scheduler and measure wait times for three processes.
+Distributed systems|distributed systems?|dist|dist|Design a small queue. Show how retries and duplicate messages are handled.
+Databases|database systems?|db|sql|Design a normalized schema and document your index choices.
+PostgreSQL|postgres(?:ql)?|sql|postgres|Compare query plans with and without an index on sample data.
+Computer networks|computer network(?:ing|s)?|net|dist|Diagram a request through DNS, TCP and HTTP. Explain two failure scenarios.
+Cybersecurity|cyber ?security|security|net|Write a risk assessment for a sample application and propose three controls.
+Cloud computing|cloud computing|aws|dist|Diagram a web service with storage, access rules and a spending limit.
+AWS|aws|aws|dist|Sketch an AWS deployment with private storage and narrowly scoped permissions.
+Azure|azure|mscloud|dist|Plan a small Azure deployment with backup, access control and cost limits.
+Google Cloud|gcp|gcp|dist|Map a data pipeline onto Google Cloud services and document access boundaries.
+Docker|docker|linux|docker|Containerise a simple API and document how to rebuild it locally.
+Kubernetes|kubernetes|docker|kube|Run a local deployment with a health check and test a rolling update.
+CI/CD|ci[ /-]cd|git|cicd|Automate tests and block a release if the checks fail.
+Machine learning|machine learning|intro|ml|Compare a baseline and a trained model on a held-out set. Explain one failure.
+Deep learning|deep learning|ml|keras|Train a small neural network and compare training and validation losses.
+AI|artificial intelligence|aiintro|ai|Implement a search-based agent and compare two strategies on a puzzle.
+Generative AI|generative ai|genai|nlp|Compare two prompts on a fixed test set and record unsupported claims.
+Language models|(?:large )?language models?|nlp|agents|Measure answer accuracy on 20 questions and categorise mistakes.
+NLP|natural language processing|ml|nlp|Build a text classifier and review ten misclassified examples.
+Computer vision|computer vision|keras|cv|Evaluate an image classifier under different lighting conditions.
+Reinforcement learning|reinforcement learning|ml|rl|Train a simple game agent and plot average reward against a baseline.
+PyTorch|pytorch|torch|keras|Train a classifier and save and reload its weights for inference.
+TensorFlow|tensorflow|tf|ml|Train a small model and evaluate predictions on unseen samples.
+Pandas|pandas|pandas|clean|Clean a messy CSV and document the missing-value decisions.
+Spark|(?:apache )?spark|pandas|spark|Group a sample dataset by key and explain how partitioning affects work.
+Data analysis|data analysis|hp344|data|Analyse trends in a public dataset and write three actionable observations.
+Statistics|statistics|statistics|r|Calculate a confidence interval and explain what the sample cannot tell you.
+Experimentation|a/b test(?:s|ing)?|statistics|explain|Plan an A/B test with a metric, a sample size and a stopping rule.
+Data visualization|data visuali[sz]ation|viz|hp11|Visualise two trends with labelled axes and explain one caveat.
+Tableau|tableau|viz|tableau|Build a dashboard with a filter and a drill-down view.
+Power BI|power ?bi|hp11|powerbi|Import two tables, create a relationship and build a report with one measure.
+Excel|excel(?:\s+skills)?|excel|hp11|Build a pivot table, chart and validation rule for a small budget.
+Linear algebra|linear algebra|math|ml|Use matrix operations to fit a line and compare predictions to observations.
+Probability|probability|statistics|r|Simulate a probability distribution and compare it with the theoretical result.
+MATLAB|matlab|matlab|math|Simulate a signal and use a plot to show the effect of noise.
+Electronics|electronic circuits?|circuits|hardware|Analyse a small sensor circuit and check the predicted output in simulation.
+Embedded systems|embedded systems?|hardware|iot|Simulate sensor readings, filter noise and log anomalies.
+FPGA|fpga[s]?|hardware|hardware|Design a counter with a reset and verify its truth table in simulation.
+Mechanical design|mechanical design|physics|mech|Sketch a load-bearing bracket and justify its dimensions and material.
+CAD|cad|mechanical|mech|Model a part with tolerances and export a dimensioned drawing.
+Game development|game development|game|game|Build a playable scene with scoring and one difficulty adjustment.
+Figma|figma|hp16|figma|Prototype a three-screen flow and revise it after two usability tests.
+UX design|ux design|hp16|design|Interview two users and prototype a better onboarding flow.
+Product management|product management|hp16|hp380|Write a one-page product brief with a user problem and success metric.
+Project management|project management|hp380|hp13|Break a feature into milestones with owners, dependencies and risks.
+Technical writing|technical writing|techwrite|write2|Write a quick-start guide and ask a peer to complete it without help.
+Communication|communication skills|hp9|hp12|Present a two-minute project demo and simplify one unclear part.
+Presentations|presentations?|hp12|hp11|Explain a dataset in three slides and answer a follow-up question.
+Finance|financial (?:analysis|modeling)|hp21|hp24|Build a cash-flow forecast and stress-test the assumptions.
+Accounting|accounting|hp21|hp20|Reconcile sample transactions and produce a profit-and-loss statement.
+Marketing|marketing strategy|hp27|hp25|Define one audience, design two campaign variants and pick a success metric.
+Sales|sales strategy|hp32|hp35|Create a mock discovery call and a follow-up plan for three customer needs.
+Recruiting|recruit(?:ing|ment)|hp9|hp362|Draft a structured screening rubric and a respectful candidate email.
+Data science|data science|data|kml|Compare a simple baseline with a learned model on a public dataset and visualise the errors.
+Perl|perl|perl|perl|Parse sample logs and count errors by type using hashes.
+Scala|scala|scala|spark|Write a data transformation and test it against empty and duplicate input.
+Software design|software design|cs|dist|Draw a service boundary diagram and explain the trade-offs of one design.
+Blockchain|blockchain|blockchain|blockchain|Diagram a ledger update and explain which participants verify a transaction.
+Accessibility|web accessibility|html|access|Test every action using a keyboard and fix missing form labels.
+Animation|animat(?:ions?|ors?)|anim|game|Create a short keyframed movement and refine its timing using feedback.
+Digital illustration|illustration|concept art|digital painting|art|art|Develop three thumbnail sketches and finish one with a deliberate colour palette.
+Community management|community manage(?:r|ment)|hp9|hp25|Plan a week of community activities and an escalation process for feedback.
