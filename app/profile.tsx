@@ -42,6 +42,7 @@ export function Fit({row,profile,update,close,edit,learn}:Editor&{row:Row,edit:(
    </div>)}</div>
    <p className="caption">Selecting a skill updates your profile for all internships on this device.</p>
    <h4><ListChecks size={19}/>Eligibility check</h4>
+   {row.eligibility&&<p>{row.eligibility}</p>}
    <p>Check the degree, graduation year, location, work authorisation and availability in the <External item={row}>original posting</External>. Do you meet the mandatory requirements?</p>
    <div className="chips">{([['unknown','Not sure'],['eligible','Yes'],['blocked','No']] as [Check,string][]).map(([id,t])=>
     <Choice key={id} name={t} on={state===id} click={()=>update({...profile,checks:{...profile.checks,[row.u]:id}})}/>)}</div>

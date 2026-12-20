@@ -1,7 +1,7 @@
 import logos from './logos.json'
 import {useEffect,useRef,useState,type ReactNode} from 'react'
 import {Bookmark,Check,X} from 'lucide-react'
-import {type Row} from './model'
+import {type Row,date,windowMatch} from './model'
 
 const marks: Record<string,string> = logos
 export function Logo({name}:{name:string}){
@@ -34,4 +34,27 @@ export function Modal({title,close,children}:{title:string,close:()=>void,childr
 }
 export function Choice({name,on,click}:{name:string,on:boolean,click:()=>void}){
   return <button aria-pressed={on} className="choice" onClick={click}>{on&&<Check size={14}/>}{name}</button>
+}
+
+export function Signals({row}:{row:Row}){
+  const fresh=windowMatch(row,'Added This Week')
+  const provider=row.k!==2 && row.companyFirst && windowMatch({...row,first:row.companyFirst},'Added This Week')
+  const verified=!row.pending && row.verified && windowMatch({...row,first:row.verified},'Added This Week')
+  return <>
+    {(fresh||provider||verified||row.pending)&&<div className="badges signals">
+      {fresh&&<span>Newly Discovered</span>}
+      {provider&&<span>New Company</span>}
+      {verified&&<span title={'Source checked '+row.verified}>Verified Source</span>}
+      {row.pending&&<span>Check availability</span>}
+    </div>}
+    {(row.description||row.stipend||row.source||row.first||row.verified)&&<details className="facts">
+      <summary>Listing details</summary>
+      {row.description&&<p>{row.description}</p>}
+      {row.k!==3&&row.eligibility&&<p>{row.eligibility}</p>}
+      {[row.published&&'Published · '+date(row.published),row.mode,row.stipend,row.duration,row.fees&&'Fee · '+row.fees,row.certificateCost&&'Certificate · '+row.certificateCost,
+       row.deadline&&'Deadline · '+date(row.deadline),row.first&&'Added · '+date(row.first),
+       row.verified&&'Verified · '+date(row.verified)].filter(Boolean).map(s=><div key={s}>{s}</div>)}
+      {row.source?.startsWith('https://')&&<a href={row.source} target="_blank" rel="noopener noreferrer">Original source ↗</a>}
+    </details>}
+  </>
 }

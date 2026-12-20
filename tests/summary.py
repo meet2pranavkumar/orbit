@@ -1,16 +1,17 @@
-"""A short report on the Actions run page."""
-import json
-from pathlib import Path
+"""Render aggregate counts, never untrusted HTML from search results."""
 
-data = json.loads(Path('public/feed.json').read_text(encoding='utf-8'))
-rows = data['items']
-certs = [row for row in rows if row['tag'] == 'Free certificate']
-print('## Orbit feed for', data['date'], '(India)')
-print('\n| Section | Listings |\n| --- | ---: |')
-for kind, title in enumerate(('Internships', 'Free learning', 'Tech news', 'Student programs')):
-    count = sum(row['k'] == kind for row in rows)
-    print(f'| {title} | {count} |')
-print()
-print(f"{len(certs)} free certificates across {len({r['x'] for r in certs})} providers.")
-print()
-print('Unavailable or cached sources', ', '.join(data['failed']) or '— none')
+from pathlib import Path
+import json
+
+p = Path("daily-report.json")
+if p.exists():
+    report = json.loads(p.read_text())
+    print("## Orbit discovery ·", report["day"], report["status"])
+    print("\n| Metric | Result |\n| --- | ---: |")
+    for k, v in report.items():
+        if isinstance(v, (int, list)):
+            print("|", k.replace("_", " ").capitalize(), "|", len(v) if isinstance(v, list) else v, "|")
+    print("\nRemaining quotas", report["quota"])
+    print("\nSee the workflow log for unavailable sources and the discovery step status.")
+else:
+    print("No discovery report was produced.")

@@ -20,7 +20,7 @@ function secureLink(value: unknown): boolean {
 
 export function readSaved(value: unknown): Row[] {
   if (!Array.isArray(value)) return []
-  return value.filter(r => r && [0,1,2,3].includes(r.k) && secureLink(r.u)
+  return value.filter(r => r && [0,1,2,3,4].includes(r.k) && secureLink(r.u)
     && (!r.info || secureLink(r.info)) && ['t','x','tag','l','d'].every(k => typeof r[k] === 'string')
     && (!r.skills || Array.isArray(r.skills)) && (!r.alt || Array.isArray(r.alt)))
 }

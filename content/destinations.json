@@ -1,0 +1,713 @@
+{
+  "Tower Research Capital": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io",
+    "www.tower-research.com"
+  ],
+  "Rubrik": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io",
+    "www.rubrik.com"
+  ],
+  "Deliveroo": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Stripe": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io",
+    "stripe.com"
+  ],
+  "Cloudflare": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Databricks": [
+    "boards.greenhouse.io",
+    "databricks.com",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io",
+    "www.databricks.com"
+  ],
+  "Coinbase": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io",
+    "www.coinbase.com"
+  ],
+  "Figma": [
+    "boards.greenhouse.io",
+    "help.figma.com",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Roblox": [
+    "boards.greenhouse.io",
+    "careers.roblox.com",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Pinterest": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io",
+    "www.pinterestcareers.com"
+  ],
+  "MongoDB": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io",
+    "www.mongodb.com"
+  ],
+  "Airbnb": [
+    "boards.greenhouse.io",
+    "careers.airbnb.com",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Brex": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io",
+    "www.brex.com"
+  ],
+  "Duolingo": [
+    "boards.greenhouse.io",
+    "careers.duolingo.com",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Lyft": [
+    "app.careerpuck.com",
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Scale AI": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "HackerRank": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Netskope": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io",
+    "www.netskope.com"
+  ],
+  "Instacart": [
+    "boards.greenhouse.io",
+    "instacart.careers",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Robinhood": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Dropbox": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io",
+    "jobs.dropbox.com"
+  ],
+  "Verkada": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "DoorDash": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Everpure": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Waymo": [
+    "boards.greenhouse.io",
+    "careers.withwaymo.com",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Datadog": [
+    "boards.greenhouse.io",
+    "careers.datadoghq.com",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Affirm": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Asana": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io",
+    "www.asana.com"
+  ],
+  "IMC": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Jump Trading": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io",
+    "www.jumptrading.com"
+  ],
+  "Samsara": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io",
+    "www.samsara.com"
+  ],
+  "SentinelOne": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io",
+    "www.sentinelone.com"
+  ],
+  "Glean": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Epic Games": [
+    "boards.greenhouse.io",
+    "epicgames.com",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Astranis": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Riot Games": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io",
+    "www.riotgames.com"
+  ],
+  "Payoneer": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io",
+    "www.payoneer.com"
+  ],
+  "Sigma": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Notion": [
+    "jobs.ashbyhq.com"
+  ],
+  "Ramp": [
+    "jobs.ashbyhq.com"
+  ],
+  "Perplexity": [
+    "jobs.ashbyhq.com"
+  ],
+  "Replit": [
+    "jobs.ashbyhq.com",
+    "replit.com"
+  ],
+  "Snowflake": [
+    "jobs.ashbyhq.com"
+  ],
+  "Paytm": [
+    "jobs.lever.co"
+  ],
+  "Meesho": [
+    "jobs.lever.co"
+  ],
+  "Zeta": [
+    "jobs.lever.co"
+  ],
+  "Fam": [
+    "jobs.lever.co"
+  ],
+  "Palantir": [
+    "jobs.lever.co"
+  ],
+  "Amazon": [
+    "www.amazon.jobs"
+  ],
+  "HP LIFE": [
+    "www.life-global.org"
+  ],
+  "Microsoft": [
+    "github.com",
+    "learn.microsoft.com",
+    "microsoft.github.io",
+    "mvp.microsoft.com",
+    "support.microsoft.com",
+    "www.microsoft.com"
+  ],
+  "TechCrunch": [
+    "techcrunch.com"
+  ],
+  "The Verge": [
+    "www.theverge.com"
+  ],
+  "Simplilearn": [
+    "www.simplilearn.com"
+  ],
+  "Turtle Techsai": [
+    "www.turtletechsai.com"
+  ],
+  "AWS": [
+    "builder.aws.com"
+  ],
+  "InternDoor": [
+    "interndoor.com"
+  ],
+  "Reskilll": [
+    "ambassadors.reskilll.com"
+  ],
+  "nabh.cloud": [
+    "nabh.cloud"
+  ],
+  "Edzy": [
+    "www.edzy.ai"
+  ],
+  "Cynchrony": [
+    "www.cynchrony.in"
+  ],
+  "StayZ": [
+    "www.stayz.tech"
+  ],
+  "FundEx Global": [
+    "www.fundexglobal.vc"
+  ],
+  "Cloudariss": [
+    "www.cloudariss.com"
+  ],
+  "Priodemy": [
+    "priodemy.com"
+  ],
+  "Wolfram": [
+    "www.wolfram.com"
+  ],
+  "GitHub": [
+    "docs.github.com"
+  ],
+  "Cursor": [
+    "cursor.com"
+  ],
+  "Google": [
+    "developer.android.com",
+    "developers.google.com",
+    "docs.cloud.google.com",
+    "google.github.io",
+    "skillshop.docebosaas.com",
+    "web.dev",
+    "www.geministudentambassador.com"
+  ],
+  "Lovable": [
+    "jobs.ashbyhq.com",
+    "lovable.dev"
+  ],
+  "Unstop": [
+    "unstop.com"
+  ],
+  "Anthropic": [
+    "boards.greenhouse.io",
+    "claude.com",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "SmartBridge": [
+    "thesmartbridge.com"
+  ],
+  "Harvard CS50": [
+    "cs50.harvard.edu"
+  ],
+  "The Odin Project": [
+    "www.theodinproject.com"
+  ],
+  "Kaggle": [
+    "www.kaggle.com"
+  ],
+  "fast.ai": [
+    "course.fast.ai"
+  ],
+  "Stanford": [
+    "cs231n.stanford.edu"
+  ],
+  "Hugging Face": [
+    "huggingface.co"
+  ],
+  "MIT OpenCourseWare": [
+    "ocw.mit.edu"
+  ],
+  "University of Helsinki": [
+    "courses.mooc.fi",
+    "devopswithdocker.com",
+    "fullstackopen.com",
+    "java-programming.mooc.fi"
+  ],
+  "GitHub Skills": [
+    "github.com"
+  ],
+  "Amazon Web Services": [
+    "aws.amazon.com"
+  ],
+  "Go": [
+    "go.dev"
+  ],
+  "LearnCpp": [
+    "www.learncpp.com"
+  ],
+  "Apple": [
+    "developer.apple.com"
+  ],
+  "TypeScript": [
+    "www.typescriptlang.org"
+  ],
+  "MIT": [
+    "missing.csail.mit.edu"
+  ],
+  "PyTorch": [
+    "pytorch.org"
+  ],
+  "TensorFlow": [
+    "www.tensorflow.org"
+  ],
+  "Apache Spark": [
+    "spark.apache.org"
+  ],
+  "Cisco": [
+    "www.netacad.com"
+  ],
+  "Tableau": [
+    "www.tableau.com"
+  ],
+  "Nand2Tetris": [
+    "www.nand2tetris.org"
+  ],
+  "Godot": [
+    "docs.godotengine.org"
+  ],
+  "PostgreSQL": [
+    "www.postgresql.org"
+  ],
+  "MathWorks": [
+    "matlabacademy.mathworks.com"
+  ],
+  "MDN": [
+    "developer.mozilla.org"
+  ],
+  "Onshape": [
+    "learn.onshape.com"
+  ],
+  "Perl": [
+    "perldoc.perl.org"
+  ],
+  "Scala": [
+    "docs.scala-lang.org"
+  ],
+  "Krita": [
+    "docs.krita.org"
+  ],
+  "Blender": [
+    "docs.blender.org"
+  ],
+  "Elements of AI": [
+    "course.elementsofai.com"
+  ],
+  "HubSpot Academy": [
+    "academy.hubspot.com"
+  ],
+  "TCS iON": [
+    "www.tcsion.com"
+  ],
+  "NVIDIA": [
+    "www.nvidia.com"
+  ],
+  "Oracle": [
+    "learn.oracle.com",
+    "mylearn.oracle.com"
+  ],
+  "OpenAI": [
+    "academy.openai.com",
+    "jobs.ashbyhq.com"
+  ],
+  "Neo4j": [
+    "graphacademy.neo4j.com"
+  ],
+  "Edge Impulse": [
+    "docs.edgeimpulse.com"
+  ],
+  "Juniper Networks": [
+    "learningportal.juniper.net"
+  ],
+  "Fortinet": [
+    "training.fortinet.com"
+  ],
+  "Qualys": [
+    "www.qualys.com"
+  ],
+  "Applitools": [
+    "testautomationu.applitools.com"
+  ],
+  "Semrush": [
+    "www.semrush.com"
+  ],
+  "Cursa": [
+    "cursa.app"
+  ],
+  "Scaler": [
+    "www.scaler.com"
+  ],
+  "Analytics Vidhya": [
+    "courses.analyticsvidhya.com",
+    "www.analyticsvidhya.com"
+  ],
+  "upGrad": [
+    "www.upgrad.com"
+  ],
+  "Intellipaat": [
+    "intellipaat.com"
+  ],
+  "Pendo": [
+    "www.pendo.io"
+  ],
+  "SCRUMstudy": [
+    "www.scrumstudy.com"
+  ],
+  "Groww": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "InMobi": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Twilio": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Reddit": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Discord": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Okta": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Elastic": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "GitLab": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Zscaler": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Khan Academy": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Squarespace": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Grafana Labs": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Canonical": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Cockroach Labs": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Fastly": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Ripple": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Taboola": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Jane Street": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Intercom": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Flexport": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Adyen": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Yext": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Toast": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Netlify": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Razorpay": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "HighRadius": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Druva": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "CommerceIQ": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "NICE": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "New Relic": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "FalconX": [
+    "boards.greenhouse.io",
+    "job-boards.eu.greenhouse.io",
+    "job-boards.greenhouse.io"
+  ],
+  "Linear": [
+    "jobs.ashbyhq.com"
+  ],
+  "Vercel": [
+    "jobs.ashbyhq.com"
+  ],
+  "Supabase": [
+    "jobs.ashbyhq.com"
+  ],
+  "Cohere": [
+    "jobs.ashbyhq.com"
+  ],
+  "Deepgram": [
+    "jobs.ashbyhq.com"
+  ],
+  "PostHog": [
+    "jobs.ashbyhq.com"
+  ],
+  "ElevenLabs": [
+    "jobs.ashbyhq.com"
+  ],
+  "Harvey": [
+    "jobs.ashbyhq.com"
+  ],
+  "Docker": [
+    "jobs.ashbyhq.com"
+  ],
+  "Quora": [
+    "jobs.ashbyhq.com"
+  ],
+  "Plaid": [
+    "jobs.ashbyhq.com"
+  ],
+  "Zapier": [
+    "jobs.ashbyhq.com"
+  ],
+  "Runway": [
+    "jobs.ashbyhq.com"
+  ],
+  "Sentry": [
+    "jobs.ashbyhq.com"
+  ],
+  "Cerebras": [
+    "jobs.ashbyhq.com"
+  ],
+  "OpenRouter": [
+    "jobs.ashbyhq.com"
+  ],
+  "Zip": [
+    "jobs.ashbyhq.com"
+  ],
+  "Sarvam": [
+    "jobs.ashbyhq.com"
+  ],
+  "CRED": [
+    "jobs.lever.co"
+  ],
+  "Nium": [
+    "jobs.lever.co"
+  ],
+  "Pocket FM": [
+    "jobs.lever.co"
+  ]
+}

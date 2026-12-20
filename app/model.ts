@@ -1,12 +1,14 @@
 export type Row={
   x:string,t:string,l:string,d:string,k:number,u:string,tag:string,
-  eligibility?:string,requirements?:string,work?:string,commitment?:string,timing?:string,
+  published?:string,first?:string,companyFirst?:string,verified?:string,pending?:boolean,source?:string,description?:string,
+  stipend?:string,duration?:string,mode?:string,fees?:string,certificateCost?:string,
+  btech?:'explicit'|'related',eligibility?:string,requirements?:string,work?:string,commitment?:string,timing?:string,
   checked?:string,deadline?:string,until?:string,reviewAfter?:string,endOfEvent?:string,info?:string,
   ai?:boolean,certificate?:string,auto?:boolean,exam?:boolean,topics?:string,
   skills?:string[],alt?:string[][],id?:string,india?:boolean,remote?:boolean,curated?:boolean
 }
 export type Path={start:string,apply:string,task:string}
-export type Data={version:number,items:Row[],date:string,ok:string[],failed:string[],paths:Record<string,Path>,companies:string[]}
+export type Data={version:number,updated?:string,items:Row[],date:string,ok:string[],failed:string[],paths:Record<string,Path>,companies:string[]}
 export type Check='unknown'|'eligible'|'blocked'
 export type Profile={skills:string[],checks:Record<string,Check>,done:string[]}
 export const blank:Profile={skills:[],checks:{},done:[]}
@@ -61,8 +63,8 @@ const statusRank=['Open','Upcoming','Check dates','Closed']
 export function results(group:Row[],query:string,org:string,filter:string,sort:string,profile:Profile,indiaOnly=false){
   const words=query.trim().toLowerCase().split(/\s+/)
   const rows=group.filter(i=>(!org||i.x===org)&&(!indiaOnly||i.india)&&
-    words.every(w=>[i.t,i.l,i.x,i.tag,i.topics,i.exam?'certification exam':'',i.ai?'AI artificial intelligence':'',i.eligibility,i.requirements,i.work,i.commitment,...(i.skills||[])].join(' ').toLowerCase().includes(w))&&
-    (filter==='All'||(filter==='India'?i.india:filter==='Remote'?i.remote:matchesCourse(i,filter))))
+    words.every(w=>[i.t,i.l,i.x,i.tag,i.description,i.mode,i.stipend,i.topics,i.exam?'certification exam':'',i.ai?'AI artificial intelligence':'',i.eligibility,i.requirements,i.work,i.commitment,...(i.skills||[])].join(' ').toLowerCase().includes(w))&&
+    (filter==='All'||(filter==='India'?i.india:filter==='Remote'?i.remote:filter==='B.Tech named'?i.btech==='explicit':matchesCourse(i,filter))))
   if(group[0]?.k===3){
     const due=(r:Row)=>r.until||(r.deadline?r.deadline+'T23:59':'9999')
     return rows.sort((a,b)=>{
@@ -95,4 +97,13 @@ export function results(group:Row[],query:string,org:string,filter:string,sort:s
     else{leading.push(row);seen.add(row.x)}
   }
   return [...leading,...rest]
+}
+
+export function windowMatch(row:Row,period:string,now=Date.now()){
+  const day=(offset=0)=>new Date(now+19800000+offset*86400000).toISOString().slice(0,10)
+  if(period==='Added Today')return row.first===day()
+  if(period==='Added This Week')return !!row.first&&row.first>=day(-6)&&row.first<=day()
+  if(period==='Closing Soon')return row.tag!=='Closed' && !!row.deadline &&
+    (row.until?Date.parse(row.until)>=now&&Date.parse(row.until)<=now+7*86400000:row.deadline>=day()&&row.deadline<=day(7))
+  return true
 }

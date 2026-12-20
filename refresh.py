@@ -8,10 +8,11 @@ import html
 import json
 import pathlib
 import re
-import subprocess
+import transport
 import xml.etree.ElementTree as ET
 from match import PATHS, skills
 import ambassadors
+import btech
 import certificates
 
 boards=json.loads(pathlib.Path('content/companies.json').read_text(encoding='utf-8'))
@@ -30,11 +31,7 @@ INTERN=re.compile(r'\b(?:interns?|internships?|co[- ]op|apprentice(?:ship)?|trai
 INDIA=re.compile(r'\b(?:india|bengaluru|bangalore|chennai|delhi|hyderabad|gurugram|gurgaon|mumbai|pune|noida|ahmedabad|kolkata|kochi|chandigarh|jaipur)\b',re.I)
 
 def download(url):
-    return subprocess.check_output([
-        'curl','-q','--proto','=https','--proto-redir','=https','--compressed','-fsSL',
-        '--connect-timeout','10','--max-time','40','--max-filesize','60000000',
-        '--retry','1','--retry-max-time','45','--',url
-    ])
+    return transport.get(url)
 
 def amazon(url):
     jobs=[]
@@ -83,8 +80,10 @@ def harvest(x,today):
                     stamp=d if tag=='Posted' else ''
                     out.append(ambassadors.board_program(x,t,u,l,stamp,desc,today,bool(INDIA.search(l))))
                 continue
+            degree=btech.eligibility(t,desc,today)
+            if not degree:continue
             found,alt=skills(t,desc,x)
-            add(0,t,u,l,d,tag,skills=found,alt=alt,india=bool(INDIA.search(l)),remote=bool(re.search(r'\bremote\b',l+' '+t,re.I)))
+            add(0,t,u,l,d,tag,**degree,description=certificates.clean(html.unescape(desc or ''))[:450],skills=found,alt=alt,india=bool(INDIA.search(l)),remote=bool(re.search(r'\bremote\b',l+' '+t,re.I)))
         return out
     b=download(url)
     if kind=='hp':
@@ -100,7 +99,7 @@ def harvest(x,today):
         priority=sorted((m for m in modules[350:] if relevant.search(m['title'])),key=lambda m:m.get('popularity') or 0, reverse=True)
         for m in modules[:350]+priority[:400]:
             if '/describe-cloud-compute/' in m['url']:continue
-            add(1,m['title'],m['url'],str(m['duration_in_minutes'])+' min · '+m['levels'][0].title(),m['last_modified'],'Free module')
+            add(1,m['title'],m['url'],str(m['duration_in_minutes'])+' min · '+m['levels'][0].title(),m['last_modified'],'Free module',description=certificates.clean(m.get('summary') or '')[:450],duration=str(m['duration_in_minutes'])+' min')
     else:
         for j in ET.fromstring(b).findall('.//item' if x=='TechCrunch' else '{*}entry'):
             if x=='TechCrunch':
@@ -194,7 +193,7 @@ def validate(feed):
             raise ValueError('Invalid source list')
     urls,ids,kinds=set(),set(),set()
     for i,r in enumerate(feed['items']):
-        if not isinstance(r,dict) or type(r.get('k')) is not int or r['k'] not in range(4):
+        if not isinstance(r,dict) or type(r.get('k')) is not int or r['k'] not in range(5):
             raise ValueError(f'Invalid item category at {i}')
         if not all(isinstance(r.get(k),str) and r[k].strip() for k in ('t','l','x','tag')):
             raise ValueError(f'Missing description at {i}')
@@ -202,6 +201,14 @@ def validate(feed):
             raise ValueError(f'Invalid or repeated link at {i}')
         if not isinstance(r.get('d'),str) or (r['d'] and dt.date.fromisoformat(r['d'])>dt.date.fromisoformat(day)):
             raise ValueError(f'Invalid date at {i}')
+        if r['k']==0 and (r.get('btech') not in ('explicit','related') or not isinstance(r.get('eligibility'),str) or not r['eligibility'].strip()):
+            raise ValueError(f'Missing undergraduate engineering evidence at {i}')
+        if 'source' in r and not safe_url(r['source']):raise ValueError('Invalid origin')
+        for field in ('first','verified','companyFirst','published','linkChecked'):
+            if r.get(field) and dt.date.fromisoformat(r[field])>dt.date.fromisoformat(day):
+                raise ValueError('Future metadata')
+        for field in ('start','deadline','endOfEvent'):
+            if r.get(field):dt.date.fromisoformat(r[field])
         if r.get('id'):
             if r['id'] in ids:raise ValueError(f'Duplicate course ID at {i}')
             if r['k']==1:ids.add(r['id'])
@@ -213,7 +220,7 @@ def validate(feed):
         if r['k']==3 and not ambassadors.verify(r,day):raise ValueError(f'Invalid student program at {i}')
         kinds.add(r['k'])
         urls.add(r['u'])
-    if len(kinds)!=4 or not feed['paths'] or not all(p['start'] in ids and p['apply'] in ids for p in feed['paths'].values()):
+    if not set(range(4)).issubset(kinds) or not feed['paths'] or not all(p['start'] in ids and p['apply'] in ids for p in feed['paths'].values()):
         raise ValueError('Missing category or broken skill roadmap')
     return feed
 
@@ -240,24 +247,12 @@ def save_snapshot(path,data):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--cache',type=pathlib.Path,help='Optional snapshot from the previous successful run')
-    parser.add_argument('--on-push',action='store_true',help='Reuse current data on code pushes and allow initial deployment during an outage')
     parser.add_argument('--check',action='store_true',help='Validate the bundled snapshot offline')
-    args=parser.parse_args()
-    path=pathlib.Path('public/feed.json')
-    old=previous_snapshot(path,args.cache)
-    data=old
-    if not args.check:
-        if args.on_push and old['date']==india_today():
-            print('Today’s data is ready. Reusing it for this code push.')
-        else:
-            try:
-                data=refresh(old)
-            except CoverageError as error:
-                if not args.on_push:raise
-                print('::warning::'+str(error))
-        save_snapshot(path,data)
-    counts=[sum(r['k']==k for r in data['items']) for k in range(4)]
+    if not parser.parse_args().check:
+        import pipeline
+        return pipeline.run()
+    data=read_feed(pathlib.Path('public/feed.json'))
+    counts=[sum(r['k']==k for r in data['items']) for k in range(5)]
     print(f"{data['date']} • {counts[0]} internships • {counts[1]} learning items • {counts[2]} headlines • {counts[3]} student programs")
     print('Unavailable or cached sources:',', '.join(data['failed']) or 'none')
 

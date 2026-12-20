@@ -61,7 +61,7 @@ class OpportunityTests(unittest.TestCase):
             rows={r['u']:r for r in feed['items']}
             self.assertEqual(len(rows),len(feed['items']))
             for row in expected:
-                self.assertEqual(rows[row['u']],row)
+                self.assertEqual({field: rows[row['u']][field] for field in row},row)
             self.assertTrue(any(r['x']=='Simplilearn' for r in rows.values()))
         self.assertIn('Simplilearn',updated['failed'])
 

@@ -1,6 +1,6 @@
 import {readFileSync} from 'node:fs'
 import assert from 'node:assert/strict'
-import {match,rank,results,blank,roleStatus,courseFilter,courseHash,courseProviders,type Data} from '../app/model'
+import {windowMatch,match,rank,results,blank,roleStatus,courseFilter,courseHash,courseProviders,type Data} from '../app/model'
 import {siteFiles,readSaved,readProfile} from '../app/session'
 
 async function test(){
@@ -14,6 +14,8 @@ async function test(){
  assert.equal(match({...r,skills:[]},['SQL']).percent,null)
  assert.deepEqual(rank([{...r,skills:['SQL','SQL']},r])[0],['SQL',2])
  const profile={...blank,skills:['Python']}
+ const named=results(jobs,'','','B.Tech named','Featured',profile)
+ assert.deepEqual(new Set(named),new Set(jobs.filter(j=>j.btech==='explicit')))
  const india=results(jobs,'','', 'India','Best match',profile)
  assert.equal(india.length,jobs.filter(j=>j.india).length)
  assert.equal(results(data.items.filter(i=>i.k===1),'','','Free certificate','Featured',profile).length,data.items.filter(i=>i.tag==='Free certificate').length)
@@ -44,6 +46,13 @@ async function test(){
  assert.ok(open.length)
  assert.equal(results(roles,'','AWS','Open','Featured',profile).length,roles.filter(i=>i.x==='AWS'&&i.tag==='Open').length)
  assert.equal(results(roles,'','','All','Featured',profile)[0].tag,'Open')
+ const indiaMidnight=Date.parse('2026-12-19T18:30:00Z')
+ const dated={...r,first:'2026-12-20',deadline:'2026-12-26',tag:'Open'}
+ assert.ok(windowMatch(dated,'Added Today',indiaMidnight))
+ assert.ok(!windowMatch(dated,'Added Today',indiaMidnight-1))
+ assert.ok(windowMatch(dated,'Closing Soon',indiaMidnight))
+ assert.ok(windowMatch(dated,'Added This Week',indiaMidnight+6*86400000))
+ assert.ok(!windowMatch(dated,'Added This Week',indiaMidnight+7*86400000))
  const sample={...roles[0],checked:'2026-12-18',tag:'Open',reviewAfter:undefined,endOfEvent:undefined,deadline:'2026-12-20',until:undefined}
  assert.equal(roleStatus(sample,Date.parse('2026-12-20T18:29:00Z')),'Open')
  assert.equal(roleStatus(sample,Date.parse('2026-12-20T18:30:00Z')),'Closed')

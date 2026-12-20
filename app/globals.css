@@ -217,3 +217,13 @@ dialog::backdrop{background:#14143373;backdrop-filter:blur(4px)}
 
 .program footer{font-size:.875rem}
 .dialog-body .window~p:not(.caption,.time){font-size:1rem}
+.discovery{margin-bottom:0;gap:7px}
+.discovery+.tools{margin-top:12px}
+.discovery .caption{margin-left:auto;font-size:.79rem}
+.signals{margin:12px 0 0;gap:5px}
+.signals span{font-size:.72rem;background:var(--soft);color:#5341b3}
+.facts{font-size:.81rem;line-height:1.5;margin:10px 0 0;color:var(--muted)}
+.facts summary{cursor:pointer}
+.facts a{color:#5541c6}
+@media(min-width:761px){.tabs{gap:clamp(10px,2vw,28px);overflow-x:auto}.tabs button{white-space:nowrap}}
+@media(max-width:760px){.discovery .caption{margin:4px 0}.tabs{height:auto;flex-wrap:wrap}.tabs button{min-height:42px}}

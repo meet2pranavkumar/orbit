@@ -1,6 +1,6 @@
 import {Award, CalendarDays, Clock3, GraduationCap, MapPin, UsersRound} from 'lucide-react'
 import {date,type Row} from './model'
-import {Logo,External,Save,Modal,type Marks} from './ui'
+import {Signals,Logo,External,Save,Modal,type Marks} from './ui'
 
 function Badge({status}:{status:string}){
  return <span className={'program-status '+(status==='Open'?'yes':status==='Upcoming'?'soon':status==='Closed'?'ended':'unknown')}>{status}</span>
@@ -17,6 +17,7 @@ type Props={row:Row,marks:Marks,show:(r:Row)=>void}
 export function Program({row,marks,show}:Props){
  return <article className="program">
    <div className="top"><Logo name={row.x}/>{row.x}<Save item={row} marks={marks}/></div>
+   <Signals row={row}/>
    <h2><button onClick={()=>show(row)}>{row.t}</button></h2>
    <div className="program-meta"><Badge status={row.tag}/><span><MapPin size={15}/>{row.l}</span></div>
    <div className="time"><Clock3 size={15}/>{row.commitment}</div>
@@ -27,6 +28,7 @@ export function Program({row,marks,show}:Props){
 export function Certificate({row,marks,show}:Props){
  return <article className="cert">
    <div className="top"><Logo name={row.x}/>{row.x}<Save item={row} marks={marks}/></div>
+   <Signals row={row}/>
    <h2><External item={row}>{row.t}</External></h2>
    <div className="loc"><GraduationCap size={17}/>{row.l}</div>
    <div className="cert-label"><Award size={16}/>{row.exam?'Free certification exam':'Free certificate'}{row.ai&&<span>AI &amp; ML</span>}</div>
