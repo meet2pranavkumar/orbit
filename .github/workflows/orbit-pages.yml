@@ -16,6 +16,8 @@ concurrency:
 
 jobs:
   build:
+    outputs:
+      digest: ${{ steps.digest.outputs.data }}
     if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
     timeout-minutes: 55
@@ -52,6 +54,34 @@ jobs:
           npm test
           npm run build
           python3 tests/check_build.py
+      - name: Prepare Telegram summary
+        id: digest
+        continue-on-error: true
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          def roadmaps(feed):
+              courses = {r.get("id") for r in feed["items"] if r["k"] == 1 and not r.get("pending")}
+              result = {}
+              for role in feed["items"]:
+                  if role["k"] != 0 or role.get("pending") or role["tag"] == "Closed":
+                      continue
+                  for skill in role.get("skills", []):
+                      path = feed["paths"].get(skill)
+                      if path and {path["start"], path["apply"]} <= courses:
+                          result[role["x"], skill] = path
+              return result
+          before = roadmaps(json.loads(subprocess.check_output(["git", "show", "HEAD:public/feed.json"])))
+          after = roadmaps(json.loads(Path("public/feed.json").read_text()))
+          report = json.loads(Path("daily-report.json").read_text())
+          data = {k:int(report[k]) for k in ("new_internships","new_courses","new_certifications","new_company_count")}
+          data["roadmaps"] = sum(before.get(k) != v for k,v in after.items())
+          data["failed"] = len(report["failed_sources"])
+          data["day"] = report["day"]
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              print("data=" + json.dumps(data), file=f)
+          PY
       - name: Persist history after all checks pass
         env:
           GH_TOKEN: ${{ github.token }}
@@ -83,3 +113,49 @@ jobs:
       - name: Publish Orbit
         id: deployment
         uses: actions/deploy-pages@v5
+
+  telegram:
+    needs: [build, deploy]
+    if: ${{ !cancelled() && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions: {}
+    steps:
+      - name: Notify Orbit owner
+        env:
+          BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DIGEST: ${{ needs.build.outputs.digest }}
+          BUILD: ${{ needs.build.result }}
+          DEPLOY: ${{ needs.deploy.result }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          from urllib.request import Request, urlopen
+          env = os.environ
+          token, chat = env.get("BOT_TOKEN"), env.get("CHAT_ID")
+          if not token or not chat:
+              print("Telegram inactive. Configure both Telegram secrets.")
+              sys.exit(0)
+          run = f"https://github.com/{env['GITHUB_REPOSITORY']}/actions/runs/{env['GITHUB_RUN_ID']}"
+          if env["DEPLOY"] != "success":
+              message = f"⚠️ Orbit update failed\nBuild: {env['BUILD']} · Deploy: {env['DEPLOY']}\n{run}"
+          else:
+              message = "✅ Orbit updated"
+              if env.get("DIGEST"):
+                  data = json.loads(env["DIGEST"])
+                  message += (" · {day}\nNew internships: {new_internships}\nNew courses: {new_courses}"
+                              "\nNew certificates: {new_certifications}\nNew companies: {new_company_count}"
+                              "\nNew or changed roadmaps: {roadmaps}\nFailed sources: {failed}").format(**data)
+              message += "\nhttps://meet2pranavkumar.github.io/orbit/"
+          try:
+              body = json.dumps({"chat_id":chat.strip(), "text":message, "link_preview_options":{"is_disabled":True}}).encode()
+              req = Request("https://api.telegram.org/bot"+token.strip()+"/sendMessage",
+                            data=body, headers={"Content-Type":"application/json"})
+              with urlopen(req, timeout=20) as response:
+                  if not json.load(response).get("ok"):
+                      raise ValueError()
+          except Exception:
+              sys.exit("Telegram delivery failed. Check the bot token, chat ID and that the bot was started.")
+          print("Telegram accepted the notification.")
+          PY
