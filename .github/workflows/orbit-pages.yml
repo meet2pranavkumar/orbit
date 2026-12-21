@@ -139,10 +139,24 @@ jobs:
           if not token or not chat:
               print("Telegram inactive. Configure both Telegram secrets.")
               sys.exit(0)
-          if not re.fullmatch(r"[0-9]+:[A-Za-z0-9_-]+", token.strip()):
-              sys.exit("Telegram: invalid bot token format.")
-          if not re.fullmatch(r"[1-9][0-9]*", chat.strip()):
-              sys.exit("Telegram: expected a numeric private chat ID.")
+          token, chat = token.strip(), chat.strip()
+          token_pattern = re.compile(r"[0-9]+:[A-Za-z0-9_-]+")
+          id_pattern = re.compile(r"[1-9][0-9]*")
+          errors = []
+          if not token_pattern.fullmatch(token):
+              if id_pattern.fullmatch(token):
+                  errors.append("Bot token field contains only digits")
+              elif token_pattern.search(token):
+                  errors.append("Remove surrounding text from the bot token")
+              else:
+                  errors.append("Bot token is incomplete or incorrectly formatted")
+          if not id_pattern.fullmatch(chat):
+              if token_pattern.fullmatch(chat):
+                  errors.append("Chat ID field contains a bot token")
+              else:
+                  errors.append("Chat ID must contain only digits")
+          if errors:
+              sys.exit("Telegram: " + ". ".join(errors) + ".")
           if chat.strip() == token.strip().split(":")[0]:
               sys.exit("Telegram: the chat ID belongs to the bot itself.")
           run = f"https://github.com/{env['GITHUB_REPOSITORY']}/actions/runs/{env['GITHUB_RUN_ID']}"
