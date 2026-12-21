@@ -132,11 +132,19 @@ jobs:
           python3 - <<'PY'
           import json, os, sys
           from urllib.request import Request, urlopen
+          from urllib.error import HTTPError
+          import re
           env = os.environ
           token, chat = env.get("BOT_TOKEN"), env.get("CHAT_ID")
           if not token or not chat:
               print("Telegram inactive. Configure both Telegram secrets.")
               sys.exit(0)
+          if not re.fullmatch(r"[0-9]+:[A-Za-z0-9_-]+", token.strip()):
+              sys.exit("Telegram: invalid bot token format.")
+          if not re.fullmatch(r"[1-9][0-9]*", chat.strip()):
+              sys.exit("Telegram: expected a numeric private chat ID.")
+          if chat.strip() == token.strip().split(":")[0]:
+              sys.exit("Telegram: the chat ID belongs to the bot itself.")
           run = f"https://github.com/{env['GITHUB_REPOSITORY']}/actions/runs/{env['GITHUB_RUN_ID']}"
           if env["DEPLOY"] != "success":
               message = f"⚠️ Orbit update failed\nBuild: {env['BUILD']} · Deploy: {env['DEPLOY']}\n{run}"
@@ -155,7 +163,18 @@ jobs:
               with urlopen(req, timeout=20) as response:
                   if not json.load(response).get("ok"):
                       raise ValueError()
+          except HTTPError as err:
+              detail = err.read(4096).lower()
+              reason = {401:"token rejected", 404:"bot endpoint or token invalid",
+                        403:"bot cannot contact this user", 429:"rate limited"}.get(err.code, "request failed")
+              if b"chat not found" in detail:
+                  reason = "chat not found; start the bot and check the private chat ID"
+              elif b"blocked by the user" in detail:
+                  reason = "bot blocked by user"
+              elif b"can't initiate conversation" in detail:
+                  reason = "start the bot first"
+              sys.exit(f"Telegram: HTTP {err.code} - {reason}.")
           except Exception:
-              sys.exit("Telegram delivery failed. Check the bot token, chat ID and that the bot was started.")
+              sys.exit("Telegram: connection or response error.")
           print("Telegram accepted the notification.")
           PY
